@@ -182,7 +182,7 @@
           
   <section id="question-options-in-xlsform">
 <h1>Question options in XLSForm<a class="headerlink" href="#question-options-in-xlsform" title="Link to this heading">Â¶</a></h1>
-<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/6f34bf030852513bcbf5fd1a7e8d0f1dba725f84/source/question_options_xls.md" class="reference">29 Nov 2026</a></p>
+<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/6c3288a4c9137bf96c6abe8e8f6604a2e2ef0531/source/question_options_xls.md" class="reference">29 Nov 2026</a></p>
 <p>When designing a form in XLSForm, you can customize questions by adding hints, setting appearances, making a question mandatory, and more. To do this, you can add new columns in the <code class="docutils literal notranslate"><span class="pre">survey</span></code> worksheet of your XLSForm. These columns can be added anywhere in the worksheet, as long as the column name is typed exactly as required.</p>
 <p>This article covers the most common question options and how to add them to your XLSForm, including question hints, required questions, default responses, and question parameters.</p>
 <p class="note">
@@ -454,7 +454,7 @@ For hands-on practice with question options in XLSForm, see KoboToolbox Academyâ
 </section>
 <section id="using-values-from-the-last-saved-submission">
 <h3>Using values from the last saved submission<a class="headerlink" href="#using-values-from-the-last-saved-submission" title="Link to this heading">Â¶</a></h3>
-<p>When collecting data with both web forms and KoboCollect, you can prefill a question with an answer from the <strong>last saved submission</strong> on that device for the same form. This includes both completed submissions and submissions saved as drafts.</p>
+<p>When collecting data with both web forms and KoboCollect, you can prefill a question with an answer from the <strong>last saved submission</strong> on that device for the same form. This is useful when data collectors need to enter the same information across multiple submissions (e.g., data collector initials, province, date).</p>
 <p>In the <code class="docutils literal notranslate"><span class="pre">default</span></code> column of the survey worksheet, enter <code class="docutils literal notranslate"><span class="pre">${last-saved#question_name}</span></code>, replacing <code class="docutils literal notranslate"><span class="pre">question_name</span></code> with the name of the source question:</p>
 <p><strong>survey worksheet</strong></p>
 <table class="docutils align-default">
@@ -483,7 +483,10 @@ For hands-on practice with question options in XLSForm, see KoboToolbox Academyâ
 </tr>
 </tbody>
 </table>
-<p>Avoid using this feature in forms that collect sensitive information, as it stores an unencrypted copy of the full record on the device.</p>
+<p>The last saved record can be either a completed submission or a form saved as a draft. When filling out the form for the first time on the device, the default response will be blank and must be entered manually.</p>
+<p class="note">
+<strong>Note:</strong> Avoid using this feature in forms that collect sensitive information, as it stores an unencrypted copy of the full record on the device.
+</p>
 </section>
 </section>
 <section id="question-parameters">
