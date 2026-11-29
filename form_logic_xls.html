@@ -182,7 +182,7 @@
           
   <section id="introduction-to-form-logic-in-xlsform">
 <h1>Introduction to form logic in XLSForm<a class="headerlink" href="#introduction-to-form-logic-in-xlsform" title="Link to this heading">¶</a></h1>
-<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/33c6cc471790eafb3279d1851b4c933b783d99d0/source/form_logic_xls.md" class="reference">28 Aug 2026</a></p>
+<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/dcdd960352fdd950e5b847f9ce12ca83ad66edcc/source/form_logic_xls.md" class="reference">29 Nov 2026</a></p>
 <p>Form logic controls the flow and behavior of your form based on responses to previous questions. It allows you to create dynamic forms that adapt to user input. For example, you can use form logic to display specific questions only when relevant, validate responses, or perform calculations automatically.</p>
 <p>Key types of form logic include:</p>
 <ul class="simple">
@@ -235,9 +235,6 @@
 </tr>
 </tbody>
 </table>
-<p class="note">
-  <strong>Note:</strong> You can use <code>${instanceID}</code> to reference the unique id (<code>uuid</code>) of the current form submission, for example to use in calculations or form logic.
-</p>
 </section>
 <section id="mathematical-and-comparison-operators">
 <h2>Mathematical and comparison operators<a class="headerlink" href="#mathematical-and-comparison-operators" title="Link to this heading">¶</a></h2>
@@ -350,6 +347,14 @@ For a comprehensive list of functions in XLSForm, see <a href="https://support.k
   To learn more about using regex in KoboToolbox, see <a href="https://support.kobotoolbox.org/restrict_responses.html">Using regular expressions in XLSForm</a>.
 </p>
 </section>
+<section id="additional-xlsform-references">
+<h2>Additional XLSForm references<a class="headerlink" href="#additional-xlsform-references" title="Link to this heading">¶</a></h2>
+<p>In addition to referencing questions within the current form, XLSForm supports the following references:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">${instanceID}</span></code>: References the unique identifier (UUID) of the current form submission. This can be used in calculations, question labels, or other form logic.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">${last-saved#question_name}</span></code>: References the response to a question from the last saved submission to the same form in web forms or KoboCollect. This is useful for setting default responses based on previously collected data, such as reusing the data collector’s name across multiple records.</p></li>
+</ul>
+</section>
 </section>
 
 
@@ -451,6 +456,7 @@ For a comprehensive list of functions in XLSForm, see <a href="https://support.k
 <li class="toctree-l2"><a class="reference internal" href="#combining-conditions-using-logical-operators">Combining conditions using logical operators</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#functions">Functions</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#regex">Regex</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#additional-xlsform-references">Additional XLSForm references</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="functions_xls.html">Using functions in XLSForm</a></li>
