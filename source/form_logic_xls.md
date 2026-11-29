@@ -39,10 +39,6 @@ If a question reference includes a spelling error or is otherwise incorrect, an 
 | integer   | total_under18   | Out of the ${household_size} people, how many are under the age of 18? | . < ${household_size}    |
 | survey | 
 
-<p class="note">
-  <strong>Note:</strong> You can use <code>${instanceID}</code> to reference the unique id (<code>uuid</code>) of the current form submission, for example to use in calculations or form logic.
-</p>
-
 ## Mathematical and comparison operators 
 
 **Mathematical operators** are used to perform arithmetic calculations using numerical values in the form. Mathematical operators in XLSForm include: 
@@ -104,6 +100,14 @@ In KoboToolbox, regular expressions are evaluated using the function `regex(., '
 <p class="note">
   To learn more about using regex in KoboToolbox, see <a href="https://support.kobotoolbox.org/restrict_responses.html">Using regular expressions in XLSForm</a>.
 </p>
+
+## Additional XLSForm references
+
+In addition to referencing questions within the current form, XLSForm supports the following references:
+* `${instanceID}`: References the unique identifier (UUID) of the current form submission. This can be used in calculations, question labels, or other form logic.
+* `${last-saved#question_name}`: References the response to a question from the last saved submission to the same form in web forms or KoboCollect. This is useful for setting default responses based on previously collected data, such as reusing the data collector’s name across multiple records.
+
+
 
 
 
