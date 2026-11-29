@@ -1,5 +1,5 @@
 # Question options in XLSForm
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/6f34bf030852513bcbf5fd1a7e8d0f1dba725f84/source/question_options_xls.md" class="reference">29 Nov 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/6c3288a4c9137bf96c6abe8e8f6604a2e2ef0531/source/question_options_xls.md" class="reference">29 Nov 2026</a>
 
 When designing a form in XLSForm, you can customize questions by adding hints, setting appearances, making a question mandatory, and more. To do this, you can add new columns in the `survey` worksheet of your XLSForm. These columns can be added anywhere in the worksheet, as long as the column name is typed exactly as required. 
 
