@@ -105,7 +105,7 @@ In KoboToolbox, regular expressions are evaluated using the function `regex(., '
 
 In addition to referencing questions within the current form, XLSForm supports the following references:
 * `${instanceID}`: References the unique identifier (UUID) of the current form submission. This can be used in calculations, question labels, or other form logic.
-* `${last-saved#question_name}`: References the response to a question from the last saved submission to the same form in web forms or KoboCollect. This is useful for setting default responses based on previously collected data, such as reusing the data collector’s name across multiple records.
+* `${last-saved#question_name}`: References the response to a question from the last saved record of the same form in web forms or KoboCollect. This is useful for setting default responses based on previously collected data, such as reusing the data collector’s name across multiple records.
 
 
 
