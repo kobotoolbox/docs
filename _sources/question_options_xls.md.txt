@@ -1,5 +1,5 @@
 # Question options in XLSForm
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/eddf191e6818ed5cf038fe2f05575f5939b1d610/source/question_options_xls.md" class="reference">25 Nov 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/6f34bf030852513bcbf5fd1a7e8d0f1dba725f84/source/question_options_xls.md" class="reference">29 Nov 2026</a>
 
 When designing a form in XLSForm, you can customize questions by adding hints, setting appearances, making a question mandatory, and more. To do this, you can add new columns in the `survey` worksheet of your XLSForm. These columns can be added anywhere in the worksheet, as long as the column name is typed exactly as required. 
 
@@ -147,6 +147,20 @@ Default responses entered in the `default` field must be fixed values. To set a 
 | text | phone_name | Name of the phone owner | ${hh_name} | ${hh_name} |
 | survey | 
 
+### Using values from the last saved submission
+When collecting data with both web forms and KoboCollect, you can prefill a question with an answer from the **last saved submission** on that device for the same form. This includes both completed submissions and submissions saved as drafts.
+
+In the `default` column of the survey worksheet, enter `${last-saved#question_name}`, replacing `question_name` with the name of the source question:
+
+**survey worksheet**
+
+| type | name | label | default | 
+| :--- | :--- | :--- | :--- | 
+| text | initials | Data collector initials | ${last-saved#initials} | 
+| date | date | Today’s date | ${last-saved#date} + 1 | 
+| survey | 
+
+Avoid using this feature in forms that collect sensitive information, as it stores an unencrypted copy of the full record on the device.
 
 ## Question parameters
 
