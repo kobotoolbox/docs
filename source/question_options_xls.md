@@ -147,6 +147,20 @@ Default responses entered in the `default` field must be fixed values. To set a 
 | text | phone_name | Name of the phone owner | ${hh_name} | ${hh_name} |
 | survey | 
 
+### Using values from the last saved submission
+When collecting data with both web forms and KoboCollect, you can prefill a question with an answer from the **last saved submission** on that device for the same form. This includes both completed submissions and submissions saved as drafts.
+
+In the `default` column of the survey worksheet, enter `${last-saved#question_name}`, replacing `question_name` with the name of the source question:
+
+**survey worksheet**
+
+| type | name | label | default | 
+| :--- | :--- | :--- | :--- | 
+| text | initials | Data collector initials | ${last-saved#initials} | 
+| date | date | Today’s date | ${last-saved#date} + 1 | 
+| survey | 
+
+Avoid using this feature in forms that collect sensitive information, as it stores an unencrypted copy of the full record on the device.
 
 ## Question parameters
 
