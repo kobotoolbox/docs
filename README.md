@@ -34,7 +34,7 @@ Each commit to `master` is automatically built into production.
 
 ## Development
 
-When you already did everything from "Local installation" succesfully and just need to come back and work a bit more on the project, please use `dev.sh` script from the root of the project.
+When you already did everything from "Local installation" successfully and just need to come back and work a bit more on the project, please use `dev.sh` script from the root of the project.
 
 ## Internationalization
 
