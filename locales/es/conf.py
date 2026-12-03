@@ -118,4 +118,6 @@ html_js_files = [
 
 html_favicon = '../../source/images/index/favicon.png'
 
-redirects = {"server": "creating_account.html"}
+redirects = {"server": "creating_account.html",
+    "transcription-translation": "transcription.html",
+}
