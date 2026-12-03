@@ -219,6 +219,7 @@ Explora orientación práctica sobre los temas y funciones de KoboToolbox
   pulling_data_into_excelquery
   pulling_data_into_powerbi
   merging_dataset_excel_power_query
+  connect_google
   rest_services
   upload_to_gis
   kobotoolbox_monday_integration
