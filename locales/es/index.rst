@@ -197,6 +197,7 @@ Explora orientación práctica sobre los temas y funciones de KoboToolbox
   creating_custom_reports
   mapping_gps
   transcription-translation
+  translation
   qualitative_analysis
   converting_to_spss_and_stata
 
