@@ -1,55 +1,88 @@
-# Sécurité des données chez KoboToolbox
-**Dernière mise à jour :** <a href="https://github.com/kobotoolbox/docs/blob/f7c0f5afa58cad4b40bd6075209daef21a83ee6b/source/is_my_data_safe.md" class="reference">9 oct. 2025</a>
+# Sécurité et protection des données dans KoboToolbox
+**Dernière mise à jour :** <a href="https://github.com/kobotoolbox/docs/blob/bd5c59e14b8b74149248e9f1f910e237aefe8947/source/is_my_data_safe.md" class="reference">6 novembre 2026</a>
+
+KoboToolbox applique des mesures de sécurité administratives, physiques, organisationnelles et techniques pour protéger les données des utilisateurs. Cet article présente les mesures de sécurité mises en place sur les serveurs KoboToolbox gérés par [Kobo, Inc.](https://www.kobo.ngo/about), l’organisation à but non lucratif à l’origine de KoboToolbox.
+
+KoboToolbox [respecte](https://support.kobotoolbox.org/fr/gdpr.html) le Règlement général sur la protection des données (RGPD) de l’Union européenne. Les utilisateurs situés dans l’Union européenne peuvent également signer un [accord de traitement des données (DPA)](https://www.digisigner.com/online/showTemplate?linkId=495db186-9c9e-4627-99f7-a943282eeab5).
+
+## Confidentialité des données
+
+KoboToolbox utilise plusieurs mesures de sécurité pour empêcher les accès non autorisés aux données des utilisateurs.
+
+### Contrôle des accès physiques
+
+Les serveurs KoboToolbox sont hébergés par Amazon Web Services (AWS), qui met en œuvre des mesures de sécurité physique pour protéger ses centres de données. Ces mesures comprennent la vidéosurveillance et le contrôle de l’accès aux locaux qui abritent les serveurs. L’accès à ces locaux est réservé au personnel autorisé.
+
+<p class="note">
+Pour en savoir plus, consultez la page <a href="https://aws.amazon.com/compliance/data-center/controls/">Contrôles des centres de données AWS</a>.
+</p>
 
 
-Nous prenons la protection des données très au sérieux. La sécurité des données consiste à protéger les données de nos utilisateurs contre toute menace potentielle. Cet article résume certaines de nos mesures administratives, physiques, organisationnelles et techniques visant à garantir la sécurité des données sur les serveurs KoboToolbox gérés par Kobo, Inc., l'[organisation à but non lucratif à l'origine de KoboToolbox](https://www.kobotoolbox.org/about-us/).
+### Sécurité des comptes et chiffrement des données
 
-Nous sommes pleinement conformes au Règlement général sur la protection des données (RGPD) de l'Union européenne. Si vous êtes situé dans l'Union européenne, [vous pouvez signer un accord de traitement des données (DPA) ici](https://www.digisigner.com/online/showTemplate?linkId=495db186-9c9e-4627-99f7-a943282eeab5).
+KoboToolbox protège les comptes et les données des utilisateurs à l’aide des mesures suivantes :
 
-## Confidentialité
+* **Protection par mot de passe :** Tous les comptes KoboToolbox sont protégés par un mot de passe. Les utilisateurs reçoivent des indications sur la robustesse de leur mot de passe pour les aider à créer des mots de passe sûrs.
+* **Authentification à deux facteurs (2FA) :** Tous les utilisateurs de KoboToolbox peuvent [activer l’authentification à deux facteurs](https://support.kobotoolbox.org/fr/two_factor_authentication.html) pour renforcer la sécurité de leur compte.
+* **Stockage sécurisé des mots de passe :** Les mots de passe sont stockés sous forme d’empreintes chiffrées à l’aide du système de hachage de Django. Ce système utilise la fonction de dérivation de clé à partir d’un mot de passe, version 2 (PBKDF2), avec l’algorithme de hachage sécurisé à 256 bits (SHA-256). Les mots de passe ne sont jamais stockés en clair sur le serveur.
+* **Chiffrement au repos :** Tout le contenu des bases de données est chiffré au repos, au niveau des disques.
+* **Chiffrement en transit :** Les données transmises aux serveurs KoboToolbox sont chiffrées pour les protéger pendant leur transfert.
+* **Chiffrement avancé des données :** Les utilisateurs peuvent [activer le chiffrement au niveau du projet](https://support.kobotoolbox.org/fr/encrypting_forms.html) pour chiffrer les soumissions de formulaires avant qu’elles n’atteignent le serveur. Les données chiffrées ne peuvent être déchiffrées que localement, à l’aide de la clé privée correspondante.
 
-**Contrôle de l'accès physique**
+### Contrôle des accès internes
 
--   Des mesures de contrôle de l'accès physique, entre autres, sont mises en œuvre par Amazon Web Services (AWS), qui héberge nos serveurs KoboToolbox. Ces mesures comprennent, par exemple, la vidéosurveillance et la sécurité physique des installations de serveurs et de réseaux, le maintien d'un contrôle d'accès par badge, et la restriction de l'accès au seul personnel autorisé. Pour une liste complète des mesures techniques et organisationnelles d'AWS en matière de contrôle de l'accès physique, [consultez cet article](https://aws.amazon.com/compliance/data-center/controls/) sur les contrôles des centres de données fourni par AWS.
+L’accès aux serveurs KoboToolbox est réservé aux administrateurs système autorisés. Ils y accèdent pour mettre à jour les logiciels et assurer la maintenance des serveurs.
 
-**Contrôle de l'accès électronique**
+D’autres mesures de sécurité sont en place :
+* **Authentification :** Pour accéder aux serveurs, les administrateurs système doivent utiliser le protocole d’accès sécurisé à distance (SSH) avec une authentification par clé publique. Ils doivent utiliser l’authentification à deux facteurs pour accéder aux consoles de gestion AWS.
+* **Suivi des accès :** AWS enregistre les actions effectuées dans sa console de gestion. Kobo enregistre également les accès SSH, qui peuvent être associés aux utilisateurs autorisés grâce à leurs clés SSH.
+* **Restrictions réseau :** Les pare-feu limitent les connexions SSH aux adresses du protocole Internet (IP) qui figurent sur une liste restreinte d’adresses autorisées. Cela contribue à prévenir les accès non autorisés et les attaques par force brute.
 
--   Tous les comptes KoboToolbox sont protégés par un mot de passe. Les utilisateurs reçoivent un retour visuel sur la complexité de leur mot de passe, ce qui les encourage à choisir un mot de passe plus robuste le cas échéant. Seuls des hachages de mots de passe chiffrés sont stockés sur le serveur KoboToolbox, en utilisant le framework open source par défaut fourni par Django, qui utilise l'algorithme [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) avec un hachage SHA256. Les mots de passe en texte clair ne sont jamais enregistrés sur le serveur.
--   Tout le contenu des bases de données est chiffré au repos (chiffrement au niveau du disque).
--   Les données envoyées au serveur sont chiffrées en transit à l'aide de SHA-256 avec chiffrement RSA.
--   Les utilisateurs peuvent [choisir d'activer également le chiffrement des données de leur projet (chiffrement au niveau des données)](encrypting_forms.md), ce qui les rend inaccessibles à toutes les étapes du traitement des données et nécessite une clé privée pour les déchiffrer localement.
 
-**Contrôle de l'accès interne**
+### Protection des données dès la conception et par défaut
 
--   Seuls les administrateurs système autorisés peuvent accéder au serveur KoboToolbox. Ils ne peuvent le faire qu'à la seule fin de mettre à jour les logiciels installés ou de maintenir l'infrastructure du serveur.
--   Les administrateurs système doivent s'authentifier de manière supplémentaire, notamment par authentification par clé publique SSH, pour accéder au serveur KoboToolbox, et par authentification à deux facteurs pour accéder aux panneaux de contrôle fournis par AWS.
--   AWS fournit un journal des actions effectuées dans la console AWS. Pour les connexions SSH aux instances individuelles du serveur KoboToolbox, Kobo collecte des « événements d'accès système » par clé SSH, qui peuvent ensuite être associés aux utilisateurs autorisés.
--   SSH est en outre protégé contre les tentatives de force brute et les accès non autorisés en limitant les connexions au niveau du pare-feu à une courte liste d'adresses IP explicitement autorisées.
+KoboToolbox intègre des mesures de protection des données dans la conception de sa plateforme et dans ses paramètres par défaut :
 
-**Protection des données dès la conception et par défaut**
+* La création d’un compte KoboToolbox ne nécessite que peu d’informations personnelles.
+* Le personnel de Kobo doit respecter les politiques de confidentialité de l’organisation.
+* Kobo n’accède pas aux données traitées pour le compte des utilisateurs.
+* Les utilisateurs peuvent activer le chiffrement avancé pour protéger les soumissions avant qu’elles n’atteignent les serveurs KoboToolbox.
+* Pour faciliter la pseudonymisation des données collectées, les utilisateurs peuvent en supprimer en bloc les informations qui permettent d’identifier des personnes.
 
--   Seules des informations limitées sont requises pour créer un compte KoboToolbox.
--   Le personnel de Kobo est tenu de respecter les règles énoncées dans les politiques de confidentialité de Kobo.
--   Les données traitées pour le compte de l'utilisateur ne sont pas consultées par Kobo.
--   Les utilisateurs ont la possibilité d'appliquer un chiffrement avancé. Cela garantit que les données sont chiffrées à l'aide d'une clé publique avant d'être soumises à un serveur KoboToolbox, et qu'elles ne peuvent être déchiffrées qu'avec une clé privée sur un ordinateur local. KoboToolbox offre également la possibilité de supprimer des informations en masse une fois qu'elles ont été collectées, facilitant ainsi la pseudonymisation des données personnelles (par la suppression des identifiants).
--   Consultez la sous-section « Contrôle de l'accès électronique » ci-dessus pour plus de détails sur le retour visuel concernant la complexité des mots de passe.
+## Intégrité des données
 
-## Intégrité
+KoboToolbox met en place des mesures pour protéger les données pendant leur transmission et contrôler qui peut les soumettre.
 
-**Contrôle du transfert de données**
+### Contrôle des transferts de données
 
--   Toutes les données en transit sont protégées à l'aide de SHA-256 avec chiffrement RSA.
+Les données transmises entre les utilisateurs et les serveurs KoboToolbox sont chiffrées pour les protéger pendant leur transfert.
 
-**Contrôle de la saisie des données**
+### Contrôle de la saisie des données
 
--   Les utilisateurs contrôlent qui a la permission de saisir des données en fonction de leurs droits d'accès KoboToolbox. Les journaux d'accès HTTP stockés sur le serveur incluent l'utilisateur authentifié pour la plupart des requêtes.
+Les propriétaires de projets peuvent utiliser les paramètres de droits d’accès de KoboToolbox pour définir qui est autorisé à soumettre des données.
 
-## Disponibilité et résilience
+Pour la plupart des requêtes effectuées via le protocole de transfert hypertexte (HTTP), les journaux d’accès aux serveurs consignent également le nom d’utilisateur de la personne authentifiée. Cela facilite le suivi de l’activité des utilisateurs.
 
--   Kobo effectue des sauvegardes quotidiennes de toutes les bases de données vers un emplacement distant distinct. En cas de panne critique, toutes les données des utilisateurs seront restaurées à partir de la sauvegarde la plus récente dans les meilleurs délais.
--   Les pare-feux bloquent toutes les requêtes externes, à l'exception des connexions SSH provenant d'une courte liste d'adresses IP explicitement autorisées. Le trafic HTTP et HTTPS public ne peut pas se connecter directement au serveur KoboToolbox ; il est acheminé par l'équilibreur de charge AWS, qui le transfère ensuite aux serveurs frontaux de Kobo.
--   Les serveurs KoboToolbox sont configurés pour utiliser plusieurs instances de serveur fonctionnant simultanément et sont paramétrés pour augmenter le nombre de ces instances afin d'éviter l'impact de toute défaillance localisée. En cas d'autres défaillances menaçant le fonctionnement continu des aspects critiques du logiciel KoboToolbox, les administrateurs système sont disponibles pour intervenir dans de brefs délais afin de rétablir le service.
--   Les procédures de reporting de Kobo comprennent des alertes automatisées, l'escalade des problèmes signalés par les utilisateurs et les problèmes constatés par le personnel.
--   Les plans de continuité prévoient la disponibilité de plusieurs personnes situées dans plusieurs zones géographiques, capables de répondre aux urgences et de rétablir le service.
--   Les serveurs KoboToolbox ont démontré leur capacité à continuer de fonctionner en mode dégradé, en recevant des soumissions tout en récupérant simultanément les projets et soumissions perdus grâce à la récupération à un instant précis (PITR).
--   Les utilisateurs dont il est établi qu'ils abusent de leur compte en surchargeant le serveur KoboToolbox peuvent être suspendus ou voir leur compte restreint.
+## Disponibilité et résilience des données
+
+Pour maintenir la disponibilité du service et faciliter son rétablissement en cas de panne du système, KoboToolbox s’appuie sur des sauvegardes, des mesures de surveillance et des mesures liées à son infrastructure.
+
+### Sauvegarde et restauration des données
+
+* Kobo sauvegarde chaque jour toutes les bases de données sur un site distinct et distant.
+* En cas de panne critique, Kobo s’efforce de restaurer les données des utilisateurs aussi rapidement que possible à partir de la sauvegarde la plus récente.
+* KoboToolbox propose la restauration à un instant donné (PITR), qui permet de rétablir les données dans l’état où elles se trouvaient à un moment précis. Pendant la restauration, la plateforme peut continuer à recevoir des soumissions, mais avec une capacité réduite.
+
+### Infrastructure et disponibilité des serveurs
+
+* **Protection du réseau :** Les pare-feu limitent les connexions externes. Le trafic public, qu’il utilise le protocole HTTP ou sa version sécurisée (HTTPS), est acheminé par des répartiteurs de charge AWS plutôt que directement vers les serveurs KoboToolbox.
+* **Infrastructure redondante :** KoboToolbox utilise plusieurs instances de serveur qui fonctionnent simultanément. Des instances supplémentaires peuvent être ajoutées pour réduire l’impact des pannes localisées.
+* **Surveillance du système :** Les alertes automatiques, les signalements des utilisateurs et la surveillance assurée par le personnel aident à détecter et à traiter les problèmes techniques.
+* **Réponse aux incidents :** Les administrateurs système sont disponibles pour intervenir en cas de panne critique. Kobo tient également à jour des plans d’urgence qui prévoient de mobiliser du personnel dans plusieurs zones géographiques pour faciliter le rétablissement du service.
+
+### Prévention des interruptions de service
+En cas de sollicitations excessives des serveurs KoboToolbox ou de tout autre usage abusif du service, Kobo peut restreindre ou suspendre les comptes concernés afin de maintenir la disponibilité de la plateforme.
+
+<p class="note">
+Pour en savoir plus sur les pratiques de KoboToolbox en matière de sécurité et de protection des données, consultez le <a href="https://trust.kobotoolbox.org">Centre de confiance de KoboToolbox</a>.
+</p>
