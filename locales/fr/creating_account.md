@@ -8,7 +8,7 @@ La première étape pour tous les utilisateurs qui souhaitent commencer à utili
 
 Il existe trois façons d'accéder à **KoboToolbox** :
 
-1. **Serveurs publics** : La plupart des utilisateurs accèdent à **KoboToolbox** via l'un des serveurs publics répertoriés sur la [page d'inscription](https://www.kobotoolbox.org/sign-up/). **Le serveur KoboToolbox mondial** est utilisé par la majorité de nos utilisateurs. **Le serveur KoboToolbox Union européenne** est hébergé en Irlande et est utilisé par les organisations qui exigent ou préfèrent un hébergement des données dans l'Union européenne (UE).
+1. **Serveurs publics** : La plupart des utilisateurs accèdent à **KoboToolbox** via l'un des serveurs publics répertoriés sur la [page d'inscription](https://www.kobotoolbox.org/sign-up/). **Le serveur KoboToolbox mondial** est utilisé par la majorité de nos utilisateurs. **Le serveur KoboToolbox Union européenne** est hébergé en Irlande et en Allemagne et est utilisé par les organisations qui exigent ou préfèrent un hébergement des données dans l'Union européenne (UE).
 1. **Serveurs privés** : De nombreuses grandes organisations disposent de leur propre serveur KoboToolbox privé. Si votre organisation possède un serveur privé, vous pouvez accéder à votre compte via l'URL du serveur de votre organisation.
 1. **Installer KoboToolbox sur votre propre serveur** : Les utilisateurs avancés peuvent installer **KoboToolbox** sur leur propre serveur ou sur un ordinateur ou un appareil local à l'aide de Docker. Pour plus de détails sur l'installation de votre propre instance de **KoboToolbox**, [consultez notre dépôt kobo-install sur GitHub](https://github.com/kobotoolbox/kobo-install).
 
@@ -17,16 +17,6 @@ Il existe trois façons d'accéder à **KoboToolbox** :
 - Pour créer un nouveau compte sur **KoboToolbox**, rendez-vous sur la [page d'accueil de KoboToolbox](https://kobotoolbox.org) et cliquez sur **SIGN UP** dans le menu. Vous serez redirigé vers la [page de connexion ou de création de compte](https://www.kobotoolbox.org/sign-up/) du site web.
 
 - Les deux serveurs publics KoboToolbox sont répertoriés sur cette page.
-
-![Serveurs KoboToolbox](images/creating_account/servers-2023.png)
-
-**Le serveur KoboToolbox mondial** est utilisé par la majorité de nos utilisateurs.
-
-**Le serveur KoboToolbox Union européenne** est hébergé en Irlande et est utilisé par les organisations qui exigent ou préfèrent un hébergement des données dans l'UE.
-
-<p class="note">
-  <b>Remarque importante</b> : Il n'est pas possible de partager des projets et des données entre les deux serveurs. Cela signifie que tous les utilisateurs travaillant sur un projet partagé doivent utiliser le même serveur pour accéder au projet.
-</p>
 
 - Cliquez sur **CREATE AN ACCOUNT** sur le serveur de votre choix.
 - Sur la page **Create an account**, saisissez les informations dans le formulaire et cliquez sur **CREATE ACCOUNT**.
@@ -39,6 +29,26 @@ Il existe trois façons d'accéder à **KoboToolbox** :
 **KoboToolbox** vous enverra un e-mail contenant un lien pour activer votre compte. Si vous n'avez pas reçu l'e-mail d'activation, vérifiez votre dossier de courrier indésirable. Pour obtenir de l'aide supplémentaire, vous pouvez également consulter l'article d'aide [Problèmes liés au lien d'activation du compte](activation_link.md).
 
 - Connectez-vous à l'adresse e-mail que vous avez utilisée lors de la création de votre compte et cliquez sur le lien d'activation qui vous a été envoyé. Vous serez automatiquement connecté à **KoboToolbox**.
+
+### Choisir le bon serveur
+
+Un serveur est le système informatique où sont stockés votre compte KoboToolbox, vos projets et vos données.
+
+KoboToolbox dispose de deux serveurs publics :
+
+| **Serveur** | **Description** |
+|:---|:---|
+| **Serveur KoboToolbox mondial** | Utilisé par la plupart des utilisateurs de KoboToolbox. |
+| **Serveur KoboToolbox Union européenne** | Hébergé en Irlande et en Allemagne pour les organisations qui doivent ou préfèrent héberger leurs données dans l’Union européenne. |
+
+![Serveurs KoboToolbox](images/creating_account/servers.png)
+
+Les deux serveurs offrent les mêmes fonctionnalités. Seul le lieu d’hébergement de votre compte et de vos données diffère.
+
+<p class="note">
+<strong>Note :</strong>
+    Les projets et les données ne peuvent pas être partagés entre le serveur mondial et le serveur Union européenne. Tous les utilisateurs qui collaborent sur un projet doivent avoir un compte sur le même serveur.
+</p>
 
 ## Se reconnecter à KoboToolbox
 
