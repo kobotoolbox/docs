@@ -184,5 +184,7 @@ Open source models provide greater transparency into how data is processed. Tran
 
 Compared to commercial AI providers, which frequently update models behind the scenes and may apply filtering that can affect the analysis of complex or sensitive topics, **open source models offer greater stability and consistency** throughout the lifecycle of a project. This helps provide a more neutral and predictable baseline for qualitative research.
 
+Our AI model is instructed to base its answers only on **information explicitly provided in the source data**, without making assumptions or speculating. The model is guided to remain objective, avoid bias, protect personal information, and acknowledge when there is insufficient information to answer a question. It generates concise, structured responses based on the analysis question type and treats source data as content to analyze rather than instructions to follow.
+
 Our AI analysis features have been [extensively tested](https://www.kobo.ngo/publications/can-large-language-models-reliably-code-qualitative-humanitarian-data%3F-a-benchmark-study-against-human-expert-adjudication) against both human coders and more than 40 commercial and open-weight AI models to ensure high quality and reliable results.
 
