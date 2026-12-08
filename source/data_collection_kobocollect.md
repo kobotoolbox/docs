@@ -1,5 +1,5 @@
 # Collecting data using KoboCollect
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/78a321a0728277be6539998558b21f9bf9b41613/source/data_collection_kobocollect.md" class="reference">8 Dec 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/a641077265d4c26cc15a5f1c617df90b34003ef4/source/data_collection_kobocollect.md" class="reference">8 Dec 2026</a>
 
 
 <iframe src="https://www.youtube.com/embed/IEm61fpLoz4?si=TdlWhcVt0OxETlxl" style="width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
