@@ -127,24 +127,10 @@ To delete forms:
 
 <p>To resolve this issue, open <strong>Project settings</strong> in KoboCollect, select <strong>Server</strong>, and update the <strong>URL</strong> field using the appropriate URL below:</p>
 
-<table>
-  <thead>
-    <tr>
-      <th>KoboToolbox server</th>
-      <th>KoboCollect URL</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Global KoboToolbox Server</td>
-      <td><a href="https://kc.kobotoolbox.org/">https://kc.kobotoolbox.org/</a></td>
-    </tr>
-    <tr>
-      <td>European Union KoboToolbox Server</td>
-      <td><a href="https://kc-eu.kobotoolbox.org/">https://kc-eu.kobotoolbox.org/</a></td>
-    </tr>
-  </tbody>
-</table>
+| KoboToolbox server | KoboCollect URL |
+| :--- | :--- |
+| Global KoboToolbox Server | <a href="https://kc.kobotoolbox.org/">https://kc.kobotoolbox.org/</a> |
+| European Union KoboToolbox Server | <a href="https://kc-eu.kobotoolbox.org/">https://kc-eu.kobotoolbox.org/</a> |
 
 <p>If you are using a KoboToolbox private server, contact your server administrator to obtain the correct KoboCollect URL or <a href="https://support.kobotoolbox.org/kobocollect_on_android_latest.html#setting-up-kobocollect-manually">find it in KoboToolbox</a>.</p>
 
