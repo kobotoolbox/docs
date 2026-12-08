@@ -1,5 +1,5 @@
 # Analyzing qualitative data
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/34c4b245faabc09411d4486f639069131d6e4d48/source/qualitative_analysis.md" class="reference">7 Dec 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/765e18db801a854536c36ce9dd04935bfb46d5e4/source/qualitative_analysis.md" class="reference">8 Dec 2026</a>
 
 <iframe src="https://www.youtube.com/embed/Ud65hNS_cuo?si=aFfCfExpyn3MZVAs" style="width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
