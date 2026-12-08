@@ -178,9 +178,15 @@ If you need more AI-generated analysis requests, you can [upgrade](https://www.k
 
 ## Data privacy and model training
 
-To ensure privacy and reliability when analyzing open-ended interview transcripts, KoboToolbox securely hosts open source AI models within its own server environment rather than sending data to a commercial AI provider. Your data is **never shared with an external third-party AI company**, and you retain full control over your information.
+To ensure privacy and reliability when analyzing open-ended interview transcripts, KoboToolbox securely hosts open-weight AI models within its own server environment rather than sending data to a commercial AI provider. Your data is **never shared with an external third-party AI company**, and you retain full control over your information.
 
-Open source models provide greater transparency into how data is processed. Transcripts submitted for analysis are **never used to train, retain, or improve** the underlying AI model.
+KoboToolbox uses the following open-weight AI models for qualitative analysis:
+
+| **Analysis type**                  | **AI model** | **Model developer** |
+| ---------------------------------- | ------------ | ------------------- |
+| Text and audio transcript analysis | gpt-oss-120b | OpenAI              |
+
+Open-weight models provide greater transparency into how data is processed. Transcripts submitted for analysis are **never used to train, retain, or improve** the underlying AI model.
 
 Compared to commercial AI providers, which frequently update models behind the scenes and may apply filtering that can affect the analysis of complex or sensitive topics, **open source models offer greater stability and consistency** throughout the lifecycle of a project. This helps provide a more neutral and predictable baseline for qualitative research.
 
