@@ -182,7 +182,7 @@
           
   <section id="collecting-data-using-kobocollect">
 <h1>Collecting data using KoboCollect<a class="headerlink" href="#collecting-data-using-kobocollect" title="Link to this heading">¶</a></h1>
-<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/b34eddee3351543b2007e1fa8416c7762dddc74a/source/data_collection_kobocollect.md" class="reference">17 Jul 2026</a></p>
+<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/78a321a0728277be6539998558b21f9bf9b41613/source/data_collection_kobocollect.md" class="reference">8 Dec 2026</a></p>
 <iframe src="https://www.youtube.com/embed/IEm61fpLoz4?si=TdlWhcVt0OxETlxl" style="width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 <p>KoboCollect is a free, open-source KoboToolbox app designed for data collection on mobile devices. It is best suited for field teams of enumerators using Android phones or tablets, especially when data needs to be collected offline.</p>
 <p>Before getting started, you will need to <a class="reference external" href="https://support.kobotoolbox.org/kobocollect_on_android_latest.html">install and configure</a> the KoboCollect app. Once set up, KoboCollect allows you to fill and submit forms from your mobile device, even offline.</p>
@@ -323,6 +323,32 @@ If you anticipate frequent form updates or are using <a href="https://support.ko
 </section>
 <section id="troubleshooting">
 <h2>Troubleshooting<a class="headerlink" href="#troubleshooting" title="Link to this heading">¶</a></h2>
+<details>
+<summary><strong>Form list download failed in KoboCollect</strong></summary>
+<p>If you receive the “Form list download failed” error when attempting to download forms in KoboCollect, your server URL may be incorrect. Since November 2026, KoboCollect requires the specific KoboCollect URL associated with your KoboToolbox server. Previously working alternative URLs are no longer supported.</p>
+<p>To resolve this issue, open <strong>Project settings</strong> in KoboCollect, select <strong>Server</strong>, and update the <strong>URL</strong> field using the appropriate URL below:</p>
+<table>
+  <thead>
+    <tr>
+      <th>KoboToolbox server</th>
+      <th>KoboCollect URL</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Global KoboToolbox Server</td>
+      <td><a href="https://kc.kobotoolbox.org/">https://kc.kobotoolbox.org/</a></td>
+    </tr>
+    <tr>
+      <td>European Union KoboToolbox Server</td>
+      <td><a href="https://kc-eu.kobotoolbox.org/">https://kc-eu.kobotoolbox.org/</a></td>
+    </tr>
+  </tbody>
+</table>
+<p>If you are using a KoboToolbox private server, contact your server administrator to obtain the correct KoboCollect URL or <a href="https://support.kobotoolbox.org/kobocollect_on_android_latest.html#setting-up-kobocollect-manually">find it in KoboToolbox</a>.</p>
+<p>After updating the URL, try downloading your forms again.</p>
+</details>
+<br>
 <details>
 <summary><strong>Error message when entering data into a form</strong></summary>
 <table class="docutils align-default">
