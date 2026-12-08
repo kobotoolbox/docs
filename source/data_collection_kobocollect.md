@@ -121,6 +121,40 @@ To delete forms:
 ## Troubleshooting
 
 <details>
+<summary><strong>Form list download failed in KoboCollect</strong></summary>
+
+<p>If you receive the “Form list download failed” error when attempting to download forms in KoboCollect, your server URL may be incorrect. Since November 2026, KoboCollect requires the specific KoboCollect URL associated with your KoboToolbox server. Previously working alternative URLs are no longer supported.</p>
+
+<p>To resolve this issue, open <strong>Project settings</strong> in KoboCollect, select <strong>Server</strong>, and update the <strong>URL</strong> field using the appropriate URL below:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>KoboToolbox server</th>
+      <th>KoboCollect URL</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Global KoboToolbox Server</td>
+      <td><a href="https://kc.kobotoolbox.org/">https://kc.kobotoolbox.org/</a></td>
+    </tr>
+    <tr>
+      <td>European Union KoboToolbox Server</td>
+      <td><a href="https://kc-eu.kobotoolbox.org/">https://kc-eu.kobotoolbox.org/</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>If you are using a KoboToolbox private server, contact your server administrator to obtain the correct KoboCollect URL or <a href="https://support.kobotoolbox.org/kobocollect_on_android_latest.html#setting-up-kobocollect-manually">find it in KoboToolbox</a>.</p>
+
+<p>After updating the URL, try downloading your forms again.</p>
+
+</details>
+
+<br>
+
+<details>
 <summary><strong>Error message when entering data into a form</strong></summary>
 
 | Common error messages  | Common explanations  
