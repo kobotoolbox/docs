@@ -138,7 +138,7 @@ To learn more about setting up KoboCollect to preview and test your forms, see
 <a href="https://support.kobotoolbox.org/kobocollect_on_android_latest.html">Setting up the KoboCollect app</a>.
 </p>
 
-If you are having trouble finding the source of an error in your XLSForm, try uploading the form to [XLSForm Online](https://getodk.org/xlsform/) by ODK, which can often provide more detailed error messages and warnings to help identify and fix issues before uploading the form to KoboToolbox.
+If you are having trouble finding the source of an error in your XLSForm, try uploading the form to our [XLSForm Validator](https://validate.kobousercontent.org), which can often provide more detailed error messages and warnings to help identify and fix issues before uploading the form to KoboToolbox.
 
 ## Troubleshooting
 
@@ -260,7 +260,7 @@ To fix the error, locate the duplicate name specified in the error message and r
 
 <details>
 <summary><strong>Difficulty identifying XLSForm error</strong></summary>
-If you are having trouble finding the source of an error in your XLSForm, try uploading the form to <a href="https://getodk.org/xlsform/">XLSForm Online</a> by ODK. This tool can provide more detailed error messages and warnings, which may help you identify and fix issues before uploading the form to KoboToolbox.
+If you are having trouble finding the source of an error in your XLSForm, try uploading the form to our <a href="https://validate.kobousercontent.org">XLSForm Validator</a>. This tool can provide more detailed error messages and warnings, which may help you identify and fix issues before uploading the form to KoboToolbox.
 
 </details>
 
