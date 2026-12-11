@@ -49,8 +49,10 @@ When you open a project, you can manage it through the tabs at the top of the pa
 
 
 ## Archiving and deleting projects
-As projects become outdated or no longer needed, you can remove them from active use by **archiving** or **deleting** them. Archiving stops new submissions while keeping the form and existing data available. Deleting permanently removes the project and all of its data from your account. 
+As projects become outdated or no longer needed, you can remove them from active use by **archiving** or **deleting** them.
 
+- Archiving stops new submissions while preserving the form and existing data. Data in archived projects can still be viewed and exported, but cannot be edited.
+- Deleting permanently removes the project and all of its data from your account.
 <p class="note">
   <strong>Note:</strong> Because deleted projects cannot be recovered, delete a project only when you are certain that neither the form nor its data will be needed. Before deleting a project, we recommend <a href="https://support.kobotoolbox.org/xlsform_with_kobotoolbox.html#downloading-an-xlsform-from-kobotoolbox">downloading the form</a> as an XLSForm and <a href="https://support.kobotoolbox.org/export_download.html">exporting</a> all project data.
 </p>
