@@ -221,7 +221,7 @@ Explora orientación práctica sobre los temas y funciones de KoboToolbox
   merging_dataset_excel_power_query
   rest_services
   upload_to_gis
-  kobotoolbox_monday_integration
+  platform_integrations
   migrating_api
 
 .. raw:: html
