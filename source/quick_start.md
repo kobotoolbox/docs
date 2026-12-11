@@ -7,7 +7,7 @@ This article provides a quick guide to getting started with KoboToolbox. It expl
 
 
 <p class="note">
-    For a comprehensive introduction to form development using KoboToolbox, we recommend KoboToolbox Academy’s self-paced online <a href="https://academy.kobotoolbox.org/courses/essentials">KoboToolbox Essentials Course</a>.
+    For a comprehensive introduction to form development using KoboToolbox, we recommend KoboToolbox Academy’s <strong>free</strong> self-paced online <a href="https://academy.kobotoolbox.org/courses/essentials">KoboToolbox Essentials Course</a>.
 </p>
 
 
