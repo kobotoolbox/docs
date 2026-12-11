@@ -101,7 +101,7 @@ When using applications that support authenticated requests, such as Power BI, y
 To maintain server reliability, synchronous exports have the following limitations:
 
 - **Data refresh interval:** Data in synchronous exports update every 5 minutes. Export requests made within this 5-minute window will not include new submission data received within the 5-minute interval.
-- **Export completion time:** Exports must complete within 120 seconds. Projects with a large number of submissions or questions may fail. To avoid this, add a query constraint in the export settings to limit submissions or filter out unnecessary questions. Refer to this [Community Forum post](https://community.kobotoolbox.org/t/how-to-download-data-between-two-dates-from-date-to-date/25569/4) for guidance.
+- **Export completion time:** Exports that take longer than 120 seconds may fail. This applies to both standard and synchronous exports. To reduce export completion time, use the [advanced export options](https://support.kobotoolbox.org/advanced_export.html#selecting-data-fields-for-export) to limit the date range of submissions or select only the questions needed for your export.
 
 ## Troubleshooting
 
