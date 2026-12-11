@@ -11,7 +11,7 @@ All media files submitted by respondents can be viewed from your project’s dat
 
 1. Open your project and go to the **DATA** page.
 2. In the data table, locate the cell containing the file.
-3. Click the <i class="k-icon-qt-photo"></i> **image**, <i class="k-icon-qt-video"></i> **video**, or <i class="k-icon-qt-file"></i> **file** icon. For audio recordings, click **Open**. <i class="k-icon-arrow-up-right"></i>
+3. Click the <i class="k-icon-qt-photo"></i> **image**, <i class="k-icon-qt-video"></i> **video**, or <i class="k-icon-qt-file"></i> **file** icon. For audio recordings, click  <i class="ti-outline ti-arrows-diagonal"></i> **View details**.
 
 ![Gallery view for images](images/managing_media_responses/table.png)
 
@@ -31,7 +31,7 @@ To download a single file:
 
 1. Go to the **DATA** page.
 2. In the data table, locate the cell containing the file.
-3. Click the <i class="k-icon-qt-photo"></i> **image**, <i class="k-icon-qt-video"></i> **video**, or <i class="k-icon-qt-file"></i> **file** icon. For audio recordings, click **Open.** <i class="k-icon-arrow-up-right"></i> 
+3. Click the <i class="k-icon-qt-photo"></i> **image**, <i class="k-icon-qt-video"></i> **video**, or <i class="k-icon-qt-file"></i> **file** icon. For audio recordings, click <i class="ti-outline ti-pencil-star"></i> **Open.**  
 4. Click the <i class="k-icon-more"></i> three dots at the top of the preview.
 5. Click <i class="k-icon-download"></i> **Download.**
 
@@ -74,7 +74,7 @@ There are two ways to delete individual media files: directly from the data tabl
 You can delete individual images, videos, and files directly from the data table, with the following steps:
 
 1. In the data table, locate the cell with the media file you want to delete.
-2. Click the <i class="k-icon-qt-photo"></i> **image**, <i class="k-icon-qt-video"></i> **video**, or <i class="k-icon-qt-file"></i> **file** icon.
+2. Click the <i class="k-icon-qt-photo"></i> **image**, <i class="k-icon-qt-video"></i> **video**, or <i class="k-icon-qt-file"></i> **file** icon. For audio recordings, click <i class="ti-outline ti-pencil-star"></i> **Open.** 
 3. Click the <i class="k-icon-more"></i> **three dots** at the top of the file preview.
 4. Click <i class="k-icon-trash"></i> **Delete**, then **Delete** again to confirm.
 
