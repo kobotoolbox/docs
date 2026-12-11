@@ -80,6 +80,19 @@ Once you have added questions to your library, you can use them in future forms.
 <strong>Note:</strong> When you add a question from your question library to a form, any changes you make in the form will not affect the original version saved in the library.
 </p>
 
+### Adding library questions with translations
+
+When adding questions or question blocks from the library, KoboToolbox compares the languages defined in the library item with the languages defined in your form.
+
+How translations are imported depends on your existing form languages:
+
+- **No form language defined:** Library items containing a single language are imported without assigning a language to the form. To import library items containing multiple languages, you must first <a href="https://support.kobotoolbox.org/language_dashboard.html#setting-the-default-language" class="reference">set your form’s default language</a>.
+- **Matching languages:** Translations for matching languages are automatically imported into your form.
+- **Additional languages:** If the library item contains both matching languages and languages that are not defined in your form, you can choose to add or discard the additional languages.
+- **No matching languages:** You will be prompted to confirm whether you want to add the library item's languages to your form or cancel the import.
+
+After adding questions from the library, review your form translations and manually complete any missing translations before deploying your form.
+
 ## Adding templates to your question library
 
 <iframe src="https://www.youtube.com/embed/k-2jnfd3DrE?si=wR1zkjMjgM2Dq9mT" style="width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
