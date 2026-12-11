@@ -91,10 +91,10 @@ Enter the username and password you created during registration.
 
 You can permanently delete your KoboToolbox account at any time.
 
-Before deleting your account, you must delete all projects you own or transfer their ownership to another user.
+Before deleting your account, you must delete all projects you own or transfer their ownership to another user. You must also delete any remaining items you own in the **Library**.
 
 To delete your account:
-- Delete or transfer ownership of all projects owned by your account.
+- Delete or transfer ownership of all projects and library items owned by your account.
 - Open **Account Settings.**
 - Go to the **Profile tab.**
 - Click **Delete account.**
