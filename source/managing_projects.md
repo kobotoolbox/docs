@@ -1,5 +1,5 @@
 # Managing projects in KoboToolbox
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/d66c12822969e6fa3db776489f574522bf03eebb/source/managing_projects.md" class="reference">19 Feb 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/ece009bd59fc89068613b705e6cd582d62b75ea3/source/managing_projects.md" class="reference">11 Dec 2026</a>
 
 A **project** in KoboToolbox corresponds to a form, its settings, and all data submitted to that form. Project management begins on the **Projects home page**, where you can view, sort, filter, and organize your projects. You can also create new projects, update existing ones, and manage how they are shared with collaborators.
 
