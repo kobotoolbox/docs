@@ -28,7 +28,7 @@ You can choose from the following export types:
 | **Export type**    | **Description**                                |
 | :----------------- | :--------------------------------------------- |
 | XLS               | Microsoft Excel file (.xlsx format). This file type is recommended when collecting repeat group data.                                  |
-| CSV      | Comma Separated Values file. This file type is ideal for importing into most data management software, including databases.                                  |
+| CSV      | CSV file using semicolons as delimiters. This file type is ideal for importing into most data management software, including databases.                                  |
 | GeoJSON           | This is an open standard geospatial data interchange format, best for integrating with GIS software like ArcGIS. This file type is recommended for <a href="https://support.kobotoolbox.org/mapping_gps.html#exporting-as-geojson">analyzing GPS data</a>.            |
 | SPSS Labels           | Generates an <a href="https://support.kobotoolbox.org/converting_to_spss_and_stata.html">SPSS syntax file</a> that applies question labels and value labels to variables of KoboToolbox data imported into SPSS.         |
 | GPS Coordinates (KML)               | Generates a <a href="https://support.kobotoolbox.org/mapping_gps.html#exporting-as-kml">KML file</a> for working with your data in GIS software, such as Google Earth. This export format will not be supported in the future. We recommend using one of the other available export types instead. |
@@ -59,6 +59,13 @@ In addition to customizing value and header formats, non-legacy export formats a
 <details>
     <summary><strong>Exporting GPS data</strong></summary>
 There are several options for <a href="https://support.kobotoolbox.org/mapping_gps.html#exporting-gps-data">downloading GPS data</a>. When you export your data as CSV or XLS, the coordinates appear in multiple columns: one column with the full coordinate set, and additional columns for latitude, longitude, altitude, and precision. To prepare your data for use in GIS software such as ArcGIS, use the GeoJSON export option. The KML export format is limited and will not be supported in the future.    
+</details>
+
+<br>
+
+<details>
+<summary><strong>CSV data appears in a single column</strong></summary>
+KoboToolbox CSV exports use semicolons (;) rather than commas as delimiters. If your data appears in a single column when opening a CSV file, select the semicolon as the delimiter in your software's data import settings.
 </details>
 
 <br>
