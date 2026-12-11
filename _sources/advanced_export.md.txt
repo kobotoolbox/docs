@@ -1,5 +1,5 @@
 # Advanced options for exporting data
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/b0d195136b7fb3fe51b687cc03a5e8dcde946309/source/advanced_export.md" class="reference">22 Jun 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/46eb76eb55591d8961219fdec12d03c7e65b8e52/source/advanced_export.md" class="reference">11 Dec 2026</a>
 
 
 Advanced options provide greater control and flexibility when downloading and exporting your data. This article will guide you through customizing your data exports, from selecting data fields and handling various question types to setting parameters for different analytical needs.
@@ -34,6 +34,10 @@ Advanced export options allow you to refine your data download by including data
 | Date range | To export data submitted within a specific date range, enable this option and select the **start** and/or **end** dates. Date filters are based on submission time and use the UTC time zone. Date submitted on the start and end dates are included in the exports. |
 
 ![How to select data fields](images/advanced_export/select_data_fields.png)
+
+<p class="note">
+  <strong>Note:</strong> Exports that take longer than 120 seconds may fail. For projects with a large number of submissions or questions, use the <strong>Date range</strong> and <strong>Select questions to be exported</strong> options to reduce the size of your export.
+</p>
 
 ## Additional data format options
 
