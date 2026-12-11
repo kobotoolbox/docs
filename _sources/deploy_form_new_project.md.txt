@@ -1,5 +1,5 @@
 # Deploying forms for data collection
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/6a8a34ad69468143f1153d05edbe14a7667fbfc9/source/deploy_form_new_project.md" class="reference">24 Nov 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/2a98f02cb695bc4113fcdb5c848be68fd422f3d6/source/deploy_form_new_project.md" class="reference">11 Dec 2026</a>
 
 Before you can collect data in KoboToolbox, your form must be **deployed**. Deployment makes the form live and available for submissions. You can **redeploy** a form any time you make changes and want those changes to go live. 
 
@@ -59,6 +59,9 @@ Changes to deployed forms that can affect your data structure include:
 | Deleting a question that is used elsewhere in the form | If the question is referenced in a calculation, relevance condition, constraint, or another expression, you will also need to update those references. |
 | Changing question or choice labels | Does not affect the data structure if the question or choice name stays the same, but previously collected data will use the updated label. |
 | Changing the meaning of existing choice values | Changing choice names or labels can make data inconsistent across form versions and lead to misinterpretation. For example, this can happen if you reverse the meaning of values such as `1 = Yes` and `0 = No`, or change the direction of a Likert scale. |
+| Deleting questions or choices | Labels for deleted questions and choices are not retained and will therefore be unavailable when exporting data with labels. |
+
+If you no longer need to collect data for a question or question group, consider hiding it using [skip logic](https://support.kobotoolbox.org/skip_logic.html) with the condition `FALSE` rather than deleting it. This allows you to preserve your existing form structure and retain the question and choice labels.
 
 <p class="note">
 <strong>Note:</strong>
