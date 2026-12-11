@@ -1,5 +1,5 @@
 # Exporting and downloading your data
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/3a7a216914b825b476d11302c1fe960fc82c09c7/source/export_download.md" class="reference">11 Dec 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/1404b2c1f093f5cb4e324273686843bde6b8ca49/source/export_download.md" class="reference">11 Dec 2026</a>
 
 
 <iframe src="https://www.youtube.com/embed/bXzwvvnhj7U" style="width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
