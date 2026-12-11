@@ -39,7 +39,7 @@ To create a repeat group in XLSForm:
 
 Repeat groups function similarly to question groups. With repeat groups, you can:
 
-- Use the `field-list` appearance to [display all questions](https://support.kobotoolbox.org/grouping_questions_xls.html#appearance-settings-for-question-groups) on the same page.
+- Use the `field-list` appearance to [display all questions](https://support.kobotoolbox.org/grouping_questions_xls.html#appearance-settings-for-question-groups) on the same page (recommended, especially when using web forms).
 - Add [skip logic](https://support.kobotoolbox.org/grouping_questions_xls.html#applying-skip-logic-to-question-groups) to repeat groups in the `relevant` column.
 - Create **nested repeat groups**, where one repeat group is added [inside another](https://support.kobotoolbox.org/grouping_questions_xls.html#nested-groups).
 
