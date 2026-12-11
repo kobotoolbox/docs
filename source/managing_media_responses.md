@@ -1,5 +1,5 @@
 # Managing respondent-submitted media
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/6a2b5634cc0c2568c535e09751e51ecde73babd9/source/managing_media_responses.md" class="reference">11 Dec 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/556bd3b89a607f4d719f4619572d7698eb87a1dc/source/managing_media_responses.md" class="reference">11 Dec 2026</a>
 
 Media files collected from respondents often contain important contextual information, such as photos, recordings, or documents that support and enrich survey data. After data collection begins, these files become part of your project data and count toward your account’s [file storage limit](https://support.kobotoolbox.org/account_usage_limits.html).
 
