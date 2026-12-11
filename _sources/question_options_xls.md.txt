@@ -1,5 +1,5 @@
 # Question options in XLSForm
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/e9c7c521a9694f4cd4775db74d3a70d044ac55a3/source/question_options_xls.md" class="reference">29 Nov 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/b042b5c4fcee5ccc92bf548a92d653c227aa0ae1/source/question_options_xls.md" class="reference">11 Dec 2026</a>
 
 When designing a form in XLSForm, you can customize questions by adding hints, setting appearances, making a question mandatory, and more. To do this, you can add new columns in the `survey` worksheet of your XLSForm. These columns can be added anywhere in the worksheet, as long as the column name is typed exactly as required. 
 
@@ -70,7 +70,7 @@ To set a question as required in XLSForm:
 If a respondent does not answer a required question, they will not be able to proceed to the next page or submit the form. The default required message "This field is required" will be displayed. 
 
 <p class="note">
-<strong>Note:</strong> Only questions that require an input should be marked as required in your XLSForm. If <code>note</code> questions are marked as required, you will not be able to continue or submit the form. 
+  <strong>Note:</strong> Setting a <code>note</code> question as required prevents form submission whenever the note is displayed. Combined with <a href="https://support.kobotoolbox.org/skip_logic_xls.html" class="reference">skip logic</a>, this can be used to prevent submissions under specific conditions (e.g., when data collection has ended or based on the result of a calculation).
 </p>
 
 ### Changing the default required message 
