@@ -182,7 +182,7 @@
           
   <section id="using-the-api-for-synchronous-exports">
 <h1>Using the API for synchronous exports<a class="headerlink" href="#using-the-api-for-synchronous-exports" title="Link to this heading">¶</a></h1>
-<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/839254fe6bb6b01e3c47744995ecb629637ea3d1/source/synchronous_exports.md" class="reference">11 Dec 2026</a></p>
+<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/22620b09ef61af6322631feb795997e1123f45c6/source/synchronous_exports.md" class="reference">11 Dec 2026</a></p>
 <iframe src="https://www.youtube.com/embed/qrkLi3VixVs?si=UXE40HQX2jEQrjBs" style="width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 <p>KoboToolbox allows you to export project data in two ways:</p>
 <ul class="simple">
@@ -270,7 +270,7 @@
 <p>To maintain server reliability, synchronous exports have the following limitations:</p>
 <ul class="simple">
 <li><p><strong>Data refresh interval:</strong> Data in synchronous exports update every 5 minutes. Export requests made within this 5-minute window will not include new submission data received within the 5-minute interval.</p></li>
-<li><p><strong>Export completion time:</strong> Exports must complete within 120 seconds. Projects with a large number of submissions or questions may fail. To avoid this, add a query constraint in the export settings to limit submissions or filter out unnecessary questions. Refer to this <a class="reference external" href="https://community.kobotoolbox.org/t/how-to-download-data-between-two-dates-from-date-to-date/25569/4">Community Forum post</a> for guidance.</p></li>
+<li><p><strong>Export completion time:</strong> Exports that take longer than 120 seconds may fail. This applies to both standard and synchronous exports. To reduce export completion time, use the <a class="reference external" href="https://support.kobotoolbox.org/advanced_export.html#selecting-data-fields-for-export">advanced export options</a> to limit the date range of submissions or select only the questions needed for your export.</p></li>
 </ul>
 </section>
 <section id="troubleshooting">

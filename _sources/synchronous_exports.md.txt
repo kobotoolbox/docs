@@ -1,5 +1,5 @@
 ﻿# Using the API for synchronous exports
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/839254fe6bb6b01e3c47744995ecb629637ea3d1/source/synchronous_exports.md" class="reference">11 Dec 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/22620b09ef61af6322631feb795997e1123f45c6/source/synchronous_exports.md" class="reference">11 Dec 2026</a>
 
 
 <iframe src="https://www.youtube.com/embed/qrkLi3VixVs?si=UXE40HQX2jEQrjBs" style="width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
@@ -101,7 +101,7 @@ When using applications that support authenticated requests, such as Power BI, y
 To maintain server reliability, synchronous exports have the following limitations:
 
 - **Data refresh interval:** Data in synchronous exports update every 5 minutes. Export requests made within this 5-minute window will not include new submission data received within the 5-minute interval.
-- **Export completion time:** Exports must complete within 120 seconds. Projects with a large number of submissions or questions may fail. To avoid this, add a query constraint in the export settings to limit submissions or filter out unnecessary questions. Refer to this [Community Forum post](https://community.kobotoolbox.org/t/how-to-download-data-between-two-dates-from-date-to-date/25569/4) for guidance.
+- **Export completion time:** Exports that take longer than 120 seconds may fail. This applies to both standard and synchronous exports. To reduce export completion time, use the [advanced export options](https://support.kobotoolbox.org/advanced_export.html#selecting-data-fields-for-export) to limit the date range of submissions or select only the questions needed for your export.
 
 ## Troubleshooting
 
