@@ -1,5 +1,5 @@
 # Deploying forms for data collection
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/6a8a34ad69468143f1153d05edbe14a7667fbfc9/source/deploy_form_new_project.md" class="reference">24 Nov 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/2a98f02cb695bc4113fcdb5c848be68fd422f3d6/source/deploy_form_new_project.md" class="reference">11 Dec 2026</a>
 
 Before you can collect data in KoboToolbox, your form must be **deployed**. Deployment makes the form live and available for submissions. You can **redeploy** a form any time you make changes and want those changes to go live. 
 
