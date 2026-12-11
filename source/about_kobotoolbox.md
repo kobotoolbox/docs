@@ -1,5 +1,5 @@
 # About KoboToolbox
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/ddbe2288b63ff7ec7b3b8f64ccedc7015a4d8a3e/source/about_kobotoolbox.md" class="reference">8 Sep 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/783fa740cc97d5d36bc49de3f2dd76033f48aa7b/source/about_kobotoolbox.md" class="reference">11 Dec 2026</a>
 
 
 
