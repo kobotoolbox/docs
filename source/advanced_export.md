@@ -35,6 +35,10 @@ Advanced export options allow you to refine your data download by including data
 
 ![How to select data fields](images/advanced_export/select_data_fields.png)
 
+<p class="note">
+  <strong>Note:</strong> Exports that take longer than 120 seconds may fail. For projects with a large number of submissions or questions, use the <strong>Date range</strong> and <strong>Select questions to be exported</strong> options to reduce the size of your export.
+</p>
+
 ## Additional data format options
 
 KoboToolbox offers additional data format options to further customize your exports, such as including group names in headers, storing date and number responses as text, or including media URLs.
