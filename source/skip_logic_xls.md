@@ -109,6 +109,10 @@ To add skip logic to question groups:
 | end_group    |             |                                              |                     |
 | survey | 
 
+<p class="note">
+  <strong>Note:</strong> To always hide a question or question group, enter <code>FALSE</code> in the <code>relevant</code> column. This allows you to hide questions without deleting a question and modifying your existing form structure.
+</p>
+
 ## Troubleshooting
 <details>
 <summary><strong>Skip logic does not work as expected with multiple choice questions</strong></summary>
