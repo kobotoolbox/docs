@@ -49,7 +49,12 @@ On the **Security** page, you can:
 - View [recent account activity](https://support.kobotoolbox.org/activity_logs.html#access-logs) and export log data.
 - Log out of all devices connected to your account.
 
+<p class="note">
+  <strong>Note:</strong> For security reasons, changing your account email address requires you to reauthenticate.
+</p>
+
 ![Account security](images/account_settings/security.png)
+
 
 ## Usage
 
