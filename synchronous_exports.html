@@ -182,7 +182,7 @@
           
   <section id="using-the-api-for-synchronous-exports">
 <h1>Using the API for synchronous exports<a class="headerlink" href="#using-the-api-for-synchronous-exports" title="Link to this heading">¶</a></h1>
-<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/97316be6a5af1a0e6b8f4620bfff1c7aca8e7378/source/synchronous_exports.md" class="reference">19 Nov 2026</a></p>
+<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/839254fe6bb6b01e3c47744995ecb629637ea3d1/source/synchronous_exports.md" class="reference">11 Dec 2026</a></p>
 <iframe src="https://www.youtube.com/embed/qrkLi3VixVs?si=UXE40HQX2jEQrjBs" style="width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 <p>KoboToolbox allows you to export project data in two ways:</p>
 <ul class="simple">
@@ -248,6 +248,9 @@
 <li><p>Connect KoboToolbox to <a class="reference external" href="https://support.kobotoolbox.org/connect_excel_powerbi.html">Microsoft Excel and Power BI</a> to create reports and dashboards.</p></li>
 <li><p>Connect KoboToolbox to <a class="reference external" href="https://support.kobotoolbox.org/connect_google.html">Google Sheets and Data Studio</a> to analyze data and create interactive dashboards.</p></li>
 </ul>
+<p class="note">
+  <strong>Note:</strong> Synchronous CSV exports use semicolons (;) as delimiters. When connecting your data to an external application, ensure that the application uses the correct delimiter.
+</p>
 <section id="authentication">
 <h3>Authentication<a class="headerlink" href="#authentication" title="Link to this heading">¶</a></h3>
 <p>Many external applications can connect to your KoboToolbox data. However, not all support <strong>authenticated requests</strong>, which are requests that carry credentials (e.g., the API key or username and password) so the server can verify the caller’s identity. If the external application does not support authenticated requests, it will only be able to reach resources that have been made <strong>publicly accessible</strong> through an anonymous export link.</p>
