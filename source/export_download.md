@@ -134,7 +134,7 @@ In addition to the system-generated fields shown in the data table, some extra f
 </li>
     <li><code>_status</code>: Shows how the submission was sent. In many exports, this field is not very useful because it may contain the same value for all records.
     </li>
-    <li>You may also see <code>_notes</code> and <code>_tags</code> in some exports. These fields are deprecated but can still appear in older or existing export workflows.
+    <li>You may also see <code>_notes</code> and <code>_tags</code> in some exports. These fields are deprecated but can still appear in older exports.
     </li>
 </ul>
 
