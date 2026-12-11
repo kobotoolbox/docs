@@ -1,5 +1,5 @@
 # Managing respondent-submitted media
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/54bb9cc0c72da589bb73217349c2d1ac2763cfae/source/managing_media_responses.md" class="reference">27 Jul 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/5a389c3e873a87abb9c69d6cf51a1fc8e0844d3c/source/managing_media_responses.md" class="reference">11 Dec 2026</a>
 
 Media files collected from respondents often contain important contextual information, such as photos, recordings, or documents that support and enrich survey data. After data collection begins, **these files become part of your project data** and need to be managed carefully.
 
