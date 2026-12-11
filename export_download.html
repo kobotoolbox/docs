@@ -182,7 +182,7 @@
           
   <section id="exporting-and-downloading-your-data">
 <h1>Exporting and downloading your data<a class="headerlink" href="#exporting-and-downloading-your-data" title="Link to this heading">¶</a></h1>
-<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/3a7a216914b825b476d11302c1fe960fc82c09c7/source/export_download.md" class="reference">11 Dec 2026</a></p>
+<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/1404b2c1f093f5cb4e324273686843bde6b8ca49/source/export_download.md" class="reference">11 Dec 2026</a></p>
 <iframe src="https://www.youtube.com/embed/bXzwvvnhj7U" style="width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 <p>When using KoboToolbox, you can download your collected data in various formats and customize your export settings. This article explains how to download your collected data, including an overview of export types and available formats.</p>
 <section id="downloading-your-data">
@@ -278,17 +278,18 @@ KoboToolbox CSV exports use semicolons (;) rather than commas as delimiters. If 
 </details>
 <br>
 <details>
-    <summary><strong>Exports stuck in pending state or failed</strong></summary>
-<p>Export time depends on the number of submissions, form complexity, and current server load. If exports remain in a pending state for an extended period:</p>
-<ul class="simple">
-<li><p>Remove the stuck exports by clicking the <i class="k-icon-trash"></i> <strong>trash icon.</strong></p></li>
-<li><p>Retry the export by clicking the <strong>EXPORT</strong> button again.</p></li>
-<li><p>Avoid creating multiple exports rapidly, as this can overload the server and reduce performance for all users.</p></li>
+<summary><strong>Exports stuck in pending state or failed</strong></summary>
+<br>
+Export completion time depends on the number of submissions, form complexity, and current server load. Exports that take longer than 120 seconds may fail.
+<br><br>
+If your exports remain pending or fail:
+<ul>
+  <li>Use the <strong>Date range</strong> option to limit the number of submissions included in the export.</li>
+  <li>Use <strong>Select questions to be exported</strong> to exclude unnecessary questions.</li>
+  <li>Remove pending or failed exports and retry the export with the updated settings.</li>
+  <li>Avoid generating multiple exports in quick succession.</li>
 </ul>
-<p class="note">
-    <strong>Note:</strong> Exports will time out and show as <strong>failed</strong> after 30 minutes. This server-level limit may require you to filter the number of submissions included in the export to complete within the allowed time. An example of how to do this is discussed in the <a href="https://community.kobotoolbox.org/t/how-to-download-data-between-two-dates-from-date-to-date/25569/4">Community Forum</a>.
-</p>
-<p>If you continue to experience issues exporting your data, please post in the <a href="https://community.kobotoolbox.org/">Community Forum</a>.</p>
+For more information on limiting the size of your exports, see <a href="https://support.kobotoolbox.org/advanced_export.html#selecting-data-fields-for-export" class="reference">Advanced options for exporting data</a>.
 </details>
 <br>
 <details>
