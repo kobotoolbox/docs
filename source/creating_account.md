@@ -1,5 +1,5 @@
 # Creating a KoboToolbox account
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/a32330dd371ef65f1b2d98a171025e7fd50036bf/source/creating_account.md" class="reference">11 Dec 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/8b48d878b7b29f2edb8d660c9080e883ef7112fc/source/creating_account.md" class="reference">11 Dec 2026</a>
 
 Most users access KoboToolbox by creating an account on one of our public servers. Users can choose between:
 - The **Global KoboToolbox Server**, used by most KoboToolbox users, hosted in the United States.
