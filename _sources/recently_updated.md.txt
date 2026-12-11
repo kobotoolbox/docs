@@ -8,6 +8,6 @@
 1. [Managing respondent-submitted media](managing_media_responses.md) (11 Dec 2026)
 1. [Managing account usage limits](account_usage_limits.md) (11 Dec 2026)
 1. [Deploying forms for data collection](deploy_form_new_project.md) (11 Dec 2026)
+1. [Repeat groups in XLSForm](repeat_groups_xls.md) (11 Dec 2026)
+1. [Groups and repeat groups in the Formbuilder](group_repeat.md) (11 Dec 2026)
 1. [Getting started with the Formbuilder](formbuilder.md) (11 Dec 2026)
-1. [Editing and deleting your data](editing_deleting_data.md) (11 Dec 2026)
-1. [Adding skip logic in XLSForm](skip_logic_xls.md) (11 Dec 2026)
