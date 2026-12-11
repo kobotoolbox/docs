@@ -1,5 +1,5 @@
 # Using the KoboToolbox question library
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/26da17c7c8203fb51267183a3c44789ce7576a47/source/question_library.md" class="reference">25 Mar 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/1f0a5795579b725e53964bb7ef9a88415eb53d5c/source/question_library.md" class="reference">11 Dec 2026</a>
 
 The KoboToolbox **question library** allows you to save, reuse, and share questions across multiple forms. Instead of recreating commonly used questions and choices, you can store them in the library and quickly insert them into new forms.
 
@@ -79,6 +79,19 @@ Once you have added questions to your library, you can use them in future forms.
 <p class="note">
 <strong>Note:</strong> When you add a question from your question library to a form, any changes you make in the form will not affect the original version saved in the library.
 </p>
+
+### Adding library questions with translations
+
+When adding questions or question blocks from the library, KoboToolbox compares the languages defined in the library item with the languages defined in your form.
+
+How translations are imported depends on your existing form languages:
+
+- **No form language defined:** Library items containing a single language are imported without assigning a language to the form. To import library items containing multiple languages, you must first <a href="https://support.kobotoolbox.org/language_dashboard.html#setting-the-default-language" class="reference">set your form’s default language</a>.
+- **Matching languages:** Translations for matching languages are automatically imported into your form.
+- **Additional languages:** If the library item contains both matching languages and languages that are not defined in your form, you can choose to add or discard the additional languages.
+- **No matching languages:** You will be prompted to confirm whether you want to add the library item's languages to your form or cancel the import.
+
+After adding questions from the library, review your form translations and manually complete any missing translations before deploying your form.
 
 ## Adding templates to your question library
 

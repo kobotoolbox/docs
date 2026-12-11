@@ -182,7 +182,7 @@
           
   <section id="using-the-kobotoolbox-question-library">
 <h1>Using the KoboToolbox question library<a class="headerlink" href="#using-the-kobotoolbox-question-library" title="Link to this heading">¶</a></h1>
-<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/26da17c7c8203fb51267183a3c44789ce7576a47/source/question_library.md" class="reference">25 Mar 2026</a></p>
+<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/1f0a5795579b725e53964bb7ef9a88415eb53d5c/source/question_library.md" class="reference">11 Dec 2026</a></p>
 <p>The KoboToolbox <strong>question library</strong> allows you to save, reuse, and share questions across multiple forms. Instead of recreating commonly used questions and choices, you can store them in the library and quickly insert them into new forms.</p>
 <p>The question library can store <strong>individual questions, question blocks,</strong> and <strong>full form templates.</strong> You can also organize your content using <strong>collections</strong> to group related items by project, theme, country, or organization.</p>
 <p>Using the question library helps maintain consistency across projects, streamlines the form design process, and makes it easier to share standardized content with other members of your team. You can access the question library from the left-side menu of the KoboToolbox website.</p>
@@ -249,6 +249,18 @@
 <p class="note">
 <strong>Note:</strong> When you add a question from your question library to a form, any changes you make in the form will not affect the original version saved in the library.
 </p>
+<section id="adding-library-questions-with-translations">
+<h3>Adding library questions with translations<a class="headerlink" href="#adding-library-questions-with-translations" title="Link to this heading">¶</a></h3>
+<p>When adding questions or question blocks from the library, KoboToolbox compares the languages defined in the library item with the languages defined in your form.</p>
+<p>How translations are imported depends on your existing form languages:</p>
+<ul class="simple">
+<li><p><strong>No form language defined:</strong> Library items containing a single language are imported without assigning a language to the form. To import library items containing multiple languages, you must first <a href="https://support.kobotoolbox.org/language_dashboard.html#setting-the-default-language" class="reference">set your form’s default language</a>.</p></li>
+<li><p><strong>Matching languages:</strong> Translations for matching languages are automatically imported into your form.</p></li>
+<li><p><strong>Additional languages:</strong> If the library item contains both matching languages and languages that are not defined in your form, you can choose to add or discard the additional languages.</p></li>
+<li><p><strong>No matching languages:</strong> You will be prompted to confirm whether you want to add the library item’s languages to your form or cancel the import.</p></li>
+</ul>
+<p>After adding questions from the library, review your form translations and manually complete any missing translations before deploying your form.</p>
+</section>
 </section>
 <section id="adding-templates-to-your-question-library">
 <h2>Adding templates to your question library<a class="headerlink" href="#adding-templates-to-your-question-library" title="Link to this heading">¶</a></h2>
