@@ -131,7 +131,7 @@ You may need to delete media files in bulk, for example, to manage storage space
 
 <details>
   <summary><strong>Media attachment ZIP export fails</strong></summary>
-If your project has many media files or a slow internet connection, exporting all media attachments as a ZIP file may fail or take too long. There are two alternative options: either download the media files using the <a href="https://www.downthemall.net">DownThemAll</a> extension, or use the <a href="https://github.com/joshuaberetta/kobomedia">Kobo media</a> download script available on GitHub.
+If your project has many media files or a slow internet connection, exporting all media attachments as a ZIP file may fail or take too long. There are two alternative options: either download the media files using the <a href="https://about.downthemall.org/4.0/">DownThemAll</a> extension, or use the <a href="https://github.com/joshuaberetta/kobomedia">Kobo media</a> download script available on GitHub.
 <br> <br> 
 To download media files using the DownThemAll extension:
 <ol>
