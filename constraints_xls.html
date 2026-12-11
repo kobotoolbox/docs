@@ -182,7 +182,7 @@
           
   <section id="adding-constraints-in-xlsform">
 <h1>Adding constraints in XLSForm<a class="headerlink" href="#adding-constraints-in-xlsform" title="Link to this heading">¶</a></h1>
-<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/c6f58131d275f1d56d26e1aaa599c31a3f1b53d5/source/constraints_xls.md" class="reference">24 Jun 2026</a></p>
+<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/23b0fd2959b7d23115522938f623d30848d14422/source/constraints_xls.md" class="reference">11 Dec 2026</a></p>
 <p>Constraints, also known as validation criteria, are a type of form logic used to <strong>restrict the acceptable responses to a question based on a predefined condition</strong>. If the constraint condition is not met, a customizable error message is displayed, prompting the form user to enter a valid response.</p>
 <p class="note">
   To learn more about form logic in XLSForm, see <a href="https://support.kobotoolbox.org/form_logic_xls.html">Introduction to form logic in XLSForm</a>.
@@ -402,6 +402,62 @@ For hands-on practice with adding constraints in XLSForm, see KoboToolbox Academ
 </tr>
 </tbody>
 </table>
+<section id="setting-constraints-based-on-multiple-questions-or-calculations">
+<h3>Setting constraints based on multiple questions or calculations<a class="headerlink" href="#setting-constraints-based-on-multiple-questions-or-calculations" title="Link to this heading">¶</a></h3>
+<p>To set a constraint based on a combination of responses to multiple questions or the result of a calculation, you can use a required <code class="docutils literal notranslate"><span class="pre">note</span></code> question with <a href="https://support.kobotoolbox.org/skip_logic_xls.html" class="reference">skip logic</a>. This allows you to display a custom error message and prevent form submission when specific validation criteria are not met.</p>
+<p>To create a custom error message:</p>
+<ol class="arabic simple">
+<li><p>Add a <code class="docutils literal notranslate"><span class="pre">note</span></code> question with the error message as its label.</p></li>
+<li><p>In the <code class="docutils literal notranslate"><span class="pre">relevant</span></code> column, define the condition under which the error message should be displayed.</p></li>
+<li><p>In the <code class="docutils literal notranslate"><span class="pre">required</span></code> column, enter <code class="docutils literal notranslate"><span class="pre">TRUE</span></code>.</p></li>
+</ol>
+<p>Since a <code class="docutils literal notranslate"><span class="pre">note</span></code> question cannot be answered, respondents will not be able to submit the form while the note is displayed.</p>
+<p><strong>survey worksheet</strong></p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head text-left"><p>type</p></th>
+<th class="head text-left"><p>name</p></th>
+<th class="head text-left"><p>label</p></th>
+<th class="head text-left"><p>calculation</p></th>
+<th class="head text-left"><p>relevant</p></th>
+<th class="head text-left"><p>required</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td class="text-left"><p>date</p></td>
+<td class="text-left"><p>dob</p></td>
+<td class="text-left"><p>What is your date of birth?</p></td>
+<td class="text-left"><p></p></td>
+<td class="text-left"><p></p></td>
+<td class="text-left"><p></p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p>calculate</p></td>
+<td class="text-left"><p>age</p></td>
+<td class="text-left"><p></p></td>
+<td class="text-left"><p>int((today() - ${dob}) div 365.25)</p></td>
+<td class="text-left"><p></p></td>
+<td class="text-left"><p></p></td>
+</tr>
+<tr class="row-even"><td class="text-left"><p>note</p></td>
+<td class="text-left"><p>age_error</p></td>
+<td class="text-left"><p>You must be at least 18 years old to participate.</p></td>
+<td class="text-left"><p>${dob} != ‘’ and ${age} &lt; 18</p></td>
+<td class="text-left"><p>TRUE</p></td>
+<td class="text-left"><p></p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p>survey</p></td>
+<td class="text-left"><p></p></td>
+<td class="text-left"><p></p></td>
+<td class="text-left"><p></p></td>
+<td class="text-left"><p></p></td>
+<td class="text-left"><p></p></td>
+</tr>
+</tbody>
+</table>
+<p class="note">
+  <strong>Note:</strong> You can use <a href="https://support.kobotoolbox.org/form_style_xls.html#styling-text" class="reference">text formatting</a> to change the color of the note and make the error message more visible.
+</p>
+</section>
 </section>
 </section>
 
