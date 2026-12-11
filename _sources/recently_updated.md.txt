@@ -8,6 +8,6 @@
 1. [Adding skip logic in the Formbuilder](skip_logic.md) (11 Dec 2026)
 1. [Adding constraints in XLSForm](constraints_xls.md) (11 Dec 2026)
 1. [Managing projects in KoboToolbox](managing_projects.md) (11 Dec 2026)
+1. [Exporting and downloading your data](export_download.md) (11 Dec 2026)
 1. [Using XLSForm with KoboToolbox](xlsform_with_kobotoolbox.md) (10 Dec 2026)
 1. [Collecting data using KoboCollect](data_collection_kobocollect.md) (8 Dec 2026)
-1. [Analyzing qualitative data](qualitative_analysis.md) (8 Dec 2026)

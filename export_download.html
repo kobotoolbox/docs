@@ -182,7 +182,7 @@
           
   <section id="exporting-and-downloading-your-data">
 <h1>Exporting and downloading your data<a class="headerlink" href="#exporting-and-downloading-your-data" title="Link to this heading">¶</a></h1>
-<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/6a8a34ad69468143f1153d05edbe14a7667fbfc9/source/export_download.md" class="reference">24 Nov 2026</a></p>
+<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/3a7a216914b825b476d11302c1fe960fc82c09c7/source/export_download.md" class="reference">11 Dec 2026</a></p>
 <iframe src="https://www.youtube.com/embed/bXzwvvnhj7U" style="width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 <p>When using KoboToolbox, you can download your collected data in various formats and customize your export settings. This article explains how to download your collected data, including an overview of export types and available formats.</p>
 <section id="downloading-your-data">
@@ -213,7 +213,7 @@
 <td class="text-left"><p>Microsoft Excel file (.xlsx format). This file type is recommended when collecting repeat group data.</p></td>
 </tr>
 <tr class="row-odd"><td class="text-left"><p>CSV</p></td>
-<td class="text-left"><p>Comma Separated Values file. This file type is ideal for importing into most data management software, including databases.</p></td>
+<td class="text-left"><p>CSV file using semicolons as delimiters. This file type is ideal for importing into most data management software, including databases.</p></td>
 </tr>
 <tr class="row-even"><td class="text-left"><p>GeoJSON</p></td>
 <td class="text-left"><p>This is an open standard geospatial data interchange format, best for integrating with GIS software like ArcGIS. This file type is recommended for <a href="https://support.kobotoolbox.org/mapping_gps.html#exporting-as-geojson">analyzing GPS data</a>.</p></td>
@@ -270,6 +270,11 @@
 <details>
     <summary><strong>Exporting GPS data</strong></summary>
 There are several options for <a href="https://support.kobotoolbox.org/mapping_gps.html#exporting-gps-data">downloading GPS data</a>. When you export your data as CSV or XLS, the coordinates appear in multiple columns: one column with the full coordinate set, and additional columns for latitude, longitude, altitude, and precision. To prepare your data for use in GIS software such as ArcGIS, use the GeoJSON export option. The KML export format is limited and will not be supported in the future.    
+</details>
+<br>
+<details>
+<summary><strong>CSV data appears in a single column</strong></summary>
+KoboToolbox CSV exports use semicolons (;) rather than commas as delimiters. If your data appears in a single column when opening a CSV file, select the semicolon as the delimiter in your software's data import settings.
 </details>
 <br>
 <details>
