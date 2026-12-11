@@ -182,7 +182,7 @@
           
   <section id="editing-and-deleting-your-data">
 <h1>Editing and deleting your data<a class="headerlink" href="#editing-and-deleting-your-data" title="Link to this heading">¶</a></h1>
-<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/6a8a34ad69468143f1153d05edbe14a7667fbfc9/source/editing_deleting_data.md" class="reference">24 Nov 2026</a></p>
+<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/3649fd2973636b4d2789b2555839cbdb4a69e824/source/editing_deleting_data.md" class="reference">11 Dec 2026</a></p>
 <p>Editing and deleting data helps <strong>maintain data quality</strong> after submissions are collected. You may need to correct individual responses, update multiple records at once, duplicate a submission, or remove records that are no longer needed. KoboToolbox offers several ways to manage these tasks, including <strong>editing submissions via web form, editing raw data directly, and applying bulk updates.</strong> This article explains each method and when to use it.</p>
 <p class="note">
 <strong>Note:</strong> Submissions collected with the <a href="https://support.kobotoolbox.org/data_collection_kobocollect.html">KoboCollect app</a> cannot be edited or deleted <strong>in KoboCollect</strong> after they are submitted. All post-submission changes must be made in KoboToolbox.
@@ -341,6 +341,11 @@ If any part is missing or incorrectly formatted, the edit may not save or may ca
   To check whether a submission has been edited, you can usually compare the <code>_uuid</code> field with the <code>rootUuid</code> field in the data table or exported data. The <code>rootUuid</code> value stays the same for the original submission, while the <code>_uuid</code> value changes each time the submission is edited. If the values are different, the submission has likely been edited.
 </details>
 <br>
+<details>
+<summary><strong>Unable to edit submissions in an archived project</strong></summary>
+<br>
+Submissions in archived projects cannot be edited. To edit existing submissions, you must first <a href="https://support.kobotoolbox.org/managing_projects.html#archiving-projects" class="reference">unarchive the project</a>.
+</details>
 </section>
 </section>
 
