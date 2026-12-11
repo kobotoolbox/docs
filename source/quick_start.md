@@ -1,5 +1,5 @@
 # Quickstart guide
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/5224e960558832c7d31889fafa6cdfba84b58126/source/quick_start.md" class="reference">23 Mar 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/fddf2f6dcc8c9c095abac64f024265f82cf2c783/source/quick_start.md" class="reference">11 Dec 2026</a>
 
 <iframe src="https://www.youtube.com/embed/CYJ-Ob_7Ql8?si=SDjFjZF4zQBE-thP" style="width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
