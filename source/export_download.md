@@ -71,18 +71,18 @@ KoboToolbox CSV exports use semicolons (;) rather than commas as delimiters. If 
 <br>
 
 <details>
-    <summary><strong>Exports stuck in pending state or failed</strong></summary>
-    
-Export time depends on the number of submissions, form complexity, and current server load. If exports remain in a pending state for an extended period:
-- Remove the stuck exports by clicking the <i class="k-icon-trash"></i> <strong>trash icon.</strong>
-- Retry the export by clicking the <strong>EXPORT</strong> button again.
-- Avoid creating multiple exports rapidly, as this can overload the server and reduce performance for all users.
-
-<p class="note">
-    <strong>Note:</strong> Exports will time out and show as <strong>failed</strong> after 30 minutes. This server-level limit may require you to filter the number of submissions included in the export to complete within the allowed time. An example of how to do this is discussed in the <a href="https://community.kobotoolbox.org/t/how-to-download-data-between-two-dates-from-date-to-date/25569/4">Community Forum</a>.
-</p>
-
-If you continue to experience issues exporting your data, please post in the <a href="https://community.kobotoolbox.org/">Community Forum</a>.
+<summary><strong>Exports stuck in pending state or failed</strong></summary>
+<br>
+Export completion time depends on the number of submissions, form complexity, and current server load. Exports that take longer than 120 seconds may fail.
+<br><br>
+If your exports remain pending or fail:
+<ul>
+  <li>Use the <strong>Date range</strong> option to limit the number of submissions included in the export.</li>
+  <li>Use <strong>Select questions to be exported</strong> to exclude unnecessary questions.</li>
+  <li>Remove pending or failed exports and retry the export with the updated settings.</li>
+  <li>Avoid generating multiple exports in quick succession.</li>
+</ul>
+For more information on limiting the size of your exports, see <a href="https://support.kobotoolbox.org/advanced_export.html#selecting-data-fields-for-export" class="reference">Advanced options for exporting data</a>.
 </details>
 
 <br>
