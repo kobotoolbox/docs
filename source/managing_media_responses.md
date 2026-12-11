@@ -1,7 +1,7 @@
 # Managing respondent-submitted media
 **Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/6a2b5634cc0c2568c535e09751e51ecde73babd9/source/managing_media_responses.md" class="reference">11 Dec 2026</a>
 
-Media files collected from respondents often contain important contextual information, such as photos, recordings, or documents that support and enrich survey data. After data collection begins, **these files become part of your project data** and need to be managed carefully.
+Media files collected from respondents often contain important contextual information, such as photos, recordings, or documents that support and enrich survey data. After data collection begins, these files become part of your project data and count toward your account’s [file storage limit](https://support.kobotoolbox.org/account_usage_limits.html).
 
 This article explains how to view, download, and delete media files submitted by respondents, including images, audio recordings, videos, and other file types.
 
@@ -74,7 +74,7 @@ There are two ways to delete individual media files: directly from the data tabl
 You can delete individual images, videos, and files directly from the data table, with the following steps:
 
 1. In the data table, locate the cell with the media file you want to delete.
-2. Click the <i class="k-icon-qt-photo"></i> **image**, <i class="k-icon-qt-video"></i> **video**, or <i class="k-icon-qt-file"></i> **file** icon. For audio recordings, click <i class="ti-outline ti-pencil-star"></i> **Open.** 
+2. Click the <i class="k-icon-qt-photo"></i> **image**, <i class="k-icon-qt-video"></i> **video**, or <i class="k-icon-qt-file"></i> **file** icon. 
 3. Click the <i class="k-icon-more"></i> **three dots** at the top of the file preview.
 4. Click <i class="k-icon-trash"></i> **Delete**, then **Delete** again to confirm.
 
@@ -92,11 +92,11 @@ You can also delete media files by opening the submission view:
 
 ![Open submission view](images/managing_media_responses/open_submission_view.png)
 
-**Deleting audio files in the audio question view**
+**Deleting audio files in the audio processing view**
 
-You can delete audio files by opening the audio question view for transcription, translation, and analysis of audio questions:
+You can delete audio files by opening the audio processing view for transcription, translation, and analysis of audio questions:
 
-1. In the data table, click on **Open** <i class="k-icon-arrow-up-right"></i> to open the audio question view.
+1. In the data table, click <i class="ti-outline ti-pencil-star"></i> **Open** to open the audio processing view.
 2. In the **TRANSCRIPT**, **TRANSLATIONS**, or **ANALYSIS** tab, locate the audio file in the top right corner.
 3. Click the <i class="k-icon-more"></i> **three dots** to the right of the audio file.
 4. Click <i class="k-icon-trash"></i> **Delete**, then **Delete** again to confirm.
