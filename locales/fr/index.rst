@@ -197,6 +197,7 @@ Explorez nos ressources pour vous guider à travers les fonctionnalités de Kobo
   creating_custom_reports
   mapping_gps
   transcription-translation
+  translation
   qualitative_analysis
   converting_to_spss_and_stata
 
