@@ -87,6 +87,8 @@ To sign back into KoboToolbox, use the sign-in page for the server where you cre
 
 Enter the username and password you created during registration.
 
+If you have forgotten or lost your KoboToolbox password, you can [reset it](https://support.kobotoolbox.org/reset_password.html) from the login page.
+
 ## Deleting your KoboToolbox account
 
 You can permanently delete your KoboToolbox account at any time.
