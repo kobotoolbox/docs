@@ -107,4 +107,28 @@ Examples of more advanced validation criteria include:
 | <code>regex(., '^\d{2}$')</code> | The input is restricted to two numbers (using <a href="https://support.kobotoolbox.org/restrict_responses.html">regular expressions</a>). |
 | <code>decimal-time(.)>=0.5</code> | The time entered must be at or after 12pm.  |
 
+### Setting constraints based on multiple questions or calculations
+
+To set a constraint based on a combination of responses to multiple questions or the result of a calculation, you can use a required `note` question with <a href="https://support.kobotoolbox.org/skip_logic_xls.html" class="reference">skip logic</a>. This allows you to display a custom error message and prevent form submission when specific validation criteria are not met.
+
+To create a custom error message:
+
+1. Add a `note` question with the error message as its label.
+2. In the `relevant` column, define the condition under which the error message should be displayed.
+3. In the `required` column, enter `TRUE`.
+
+Since a `note` question cannot be answered, respondents will not be able to submit the form while the note is displayed.
+
+**survey worksheet**
+
+| type | name | label | calculation | relevant | required |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| date | dob | What is your date of birth? | | | |
+| calculate | age | | int((today() - ${dob}) div 365.25) | | |
+| note | age_error | You must be at least 18 years old to participate. | ${dob} != '' and ${age} < 18 | TRUE |
+| survey |
+
+<p class="note">
+  <strong>Note:</strong> You can use <a href="https://support.kobotoolbox.org/form_style_xls.html#styling-text" class="reference">text formatting</a> to change the color of the note and make the error message more visible.
+</p>
 
