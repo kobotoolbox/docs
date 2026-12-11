@@ -3,6 +3,7 @@
 
 1. [Question options in XLSForm](question_options_xls.md) (11 Dec 2026)
 1. [About KoboToolbox](about_kobotoolbox.md) (11 Dec 2026)
+1. [Account settings](account_settings.md) (11 Dec 2026)
 1. [Managing respondent-submitted media](managing_media_responses.md) (11 Dec 2026)
 1. [Managing account usage limits](account_usage_limits.md) (11 Dec 2026)
 1. [Deploying forms for data collection](deploy_form_new_project.md) (11 Dec 2026)
@@ -10,4 +11,3 @@
 1. [Editing and deleting your data](editing_deleting_data.md) (11 Dec 2026)
 1. [Adding skip logic in XLSForm](skip_logic_xls.md) (11 Dec 2026)
 1. [Creating a KoboToolbox account](creating_account.md) (11 Dec 2026)
-1. [﻿Using the API for synchronous exports](synchronous_exports.md) (11 Dec 2026)
