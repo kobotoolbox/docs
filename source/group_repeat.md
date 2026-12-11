@@ -107,6 +107,8 @@ During data collection, enumerators will be able to enter responses for these gr
 </p>
 
 ### Advanced settings for repeat groups
+When using repeat groups, it is recommended to **display all questions within each repetition on the same screen**, especially when collecting data using web forms. To do this, select the [field-list appearance](https://support.kobotoolbox.org/group_repeat.html?utm_source=chatgpt.com#displaying-grouped-questions-on-the-same-screen) in the group settings.
+
 Additional settings and functionalities for repeat groups are available through XLSForm, but not directly within the Formbuilder. These include setting a fixed or dynamic number of repetitions, and using information from repeat groups elsewhere in your form.
 
 <p class="note">
