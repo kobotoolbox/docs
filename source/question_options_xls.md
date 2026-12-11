@@ -70,7 +70,7 @@ To set a question as required in XLSForm:
 If a respondent does not answer a required question, they will not be able to proceed to the next page or submit the form. The default required message "This field is required" will be displayed. 
 
 <p class="note">
-<strong>Note:</strong> Only questions that require an input should be marked as required in your XLSForm. If <code>note</code> questions are marked as required, you will not be able to continue or submit the form. 
+  <strong>Note:</strong> Setting a <code>note</code> question as required prevents form submission whenever the note is displayed. Combined with <a href="https://support.kobotoolbox.org/skip_logic_xls.html" class="reference">skip logic</a>, this can be used to prevent submissions under specific conditions (e.g., when data collection has ended or based on the result of a calculation).
 </p>
 
 ### Changing the default required message 
