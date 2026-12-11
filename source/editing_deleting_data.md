@@ -188,3 +188,9 @@ If any part is missing or incorrectly formatted, the edit may not save or may ca
 
 <br>
 
+<details>
+<summary><strong>Unable to edit submissions in an archived project</strong></summary>
+<br>
+Submissions in archived projects cannot be edited. To edit existing submissions, you must first <a href="https://support.kobotoolbox.org/managing_projects.html#archiving-projects" class="reference">unarchive the project</a>.
+</details>
+
