@@ -1,5 +1,5 @@
 # Groups and repeat groups in the Formbuilder
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/f3c5465cb0a74d4b940837bfd10d6f1eca22e273/source/group_repeat.md" class="reference">11 Dec 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/07482c7591e4217b6dea120e3d8fedba851f49ca/source/group_repeat.md" class="reference">12 Dec 2026</a>
 
 
 <iframe src="https://www.youtube.com/embed/nmPACLvYnUI?si=mkUi9RBLNHObj9ei" style="width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
