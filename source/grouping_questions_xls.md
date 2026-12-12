@@ -1,5 +1,5 @@
 # Grouping questions in XLSForm
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/2e34c7ebd7b11ebe29d6f95fe0dc65854fc61a96/source/grouping_questions_xls.md" class="reference">12 Dec 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/c828f7a5fab4666c6fca7a2aad5981206cb2c149/source/grouping_questions_xls.md" class="reference">12 Dec 2026</a>
 
 Grouping questions in XLSForm helps organize related content into clear, structured sections, improving form layout and navigation. For example, you can group all demographic questions into one section.
 
