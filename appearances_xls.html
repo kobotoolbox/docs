@@ -182,7 +182,7 @@
           
   <section id="question-appearances-in-xlsform">
 <h1>Question appearances in XLSForm<a class="headerlink" href="#question-appearances-in-xlsform" title="Link to this heading">¶</a></h1>
-<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/4563b707d88e011351f1073c6482aed4d507d732/source/appearances_xls.md" class="reference">12 Dec 2026</a></p>
+<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/fa8a84ff89b863918f463f7acd472b165aed06b9/source/appearances_xls.md" class="reference">12 Dec 2026</a></p>
 <p>Question appearances allow you to customize how questions are displayed in the form and the type of responses they collect. This article explains how to add question appearances in XLSForm and lists common appearances by question type.</p>
 <p>It is important to note that some appearances only work in <a class="reference external" href="https://support.kobotoolbox.org/data_through_webforms.html">web forms</a>, while others are supported only in <a class="reference external" href="https://support.kobotoolbox.org/data_collection_kobocollect.html">KoboCollect</a>. Consider your data collection method when selecting appearances.</p>
 <p class="note">
@@ -532,6 +532,28 @@ For hands-on practice with question appearances in XLSForm, see KoboToolbox Acad
 <tr class="row-even"><td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">hidden-answer</span></code></p></td>
 <td class="text-left"><p>Hides the scanned barcode value.</p></td>
 <td class="text-left"><p>KoboCollect only</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="all-question-types">
+<h3>All question types<a class="headerlink" href="#all-question-types" title="Link to this heading">¶</a></h3>
+<p>The following appearances can be applied across question types rather than being limited to a specific type of question.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head text-left"><p><strong>Appearance</strong></p></th>
+<th class="head text-left"><p><strong>Description</strong></p></th>
+<th class="head text-left"><p><strong>Compatibility</strong></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">no-print</span></code></p></td>
+<td class="text-left"><p>Excludes the question or question group from the printed version of the form without affecting its visibility during data collection.</p></td>
+<td class="text-left"><p>Web forms only</p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">w1</span></code>, <code class="docutils literal notranslate"><span class="pre">w2</span></code>, <code class="docutils literal notranslate"><span class="pre">w3</span></code>, etc.</p></td>
+<td class="text-left"><p>Defines the relative width of a question or question group when using the <a href="https://support.kobotoolbox.org/form_style_xls.html" class="reference">Grid theme</a>.</p></td>
+<td class="text-left"><p>Web forms only</p></td>
 </tr>
 </tbody>
 </table>
