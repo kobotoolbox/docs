@@ -1,5 +1,5 @@
 # Media questions in KoboToolbox
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/e3fa9d239d6292c4cf64fe50a2d2efad6b0bbdc4/source/photo_audio_video_file.md" class="reference">12 Dec 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/e115e4559bcc8158e145bd1fd3bdaf5b306923ef/source/photo_audio_video_file.md" class="reference">12 Dec 2026</a>
 
 Many data collection projects require more than just quantitative data. KoboToolbox allows you to capture various media files from respondents, including photos, audio recordings, videos, and files, to provide key qualitative information and add visual and auditory depth to your datasets.
 
@@ -134,13 +134,6 @@ By default, the **File** question type accepts all file types. To restrict the t
 <details>
   <summary><strong>Collecting multiple images or media files</strong></summary>
   Media question types only support uploading one file at a time. To allow users to upload multiple files, you can place the media question within a repeat group, or duplicate the media question in the form as many times as needed. You can use <a href="https://support.kobotoolbox.org/skip_logic.html">skip logic</a> to display subsequent media questions only if the previous one is not blank.
-</details>
-
-<br>
-
-<details>
-  <summary><strong>Audio recording in web form prevents access to other questions</strong></summary>
-  When a user records an audio question in a web form, other questions are locked until the recording is complete. This ensures that the audio is fully captured before the user proceeds with the rest of the form.
 </details>
 
 <br>
