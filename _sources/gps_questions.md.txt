@@ -1,5 +1,5 @@
 # GPS questions in KoboToolbox
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/950a083c4776404ec123632eb83402598624d2e2/source/gps_questions.md" class="reference">12 Dec 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/b541d3f62ef90a93398fd03125f62a90c53e497d/source/gps_questions.md" class="reference">12 Dec 2026</a>
 
 GPS questions are used to **collect geographic coordinates and spatial data** during data collection. They allow you to capture precise locations, map routes, or define areas directly within your form. These question types are useful for activities such as mapping infrastructure, tracking field visits, monitoring environmental sites, or recording service locations.
 
@@ -65,6 +65,9 @@ The following advanced appearances are available for GPS questions:
 | <code>maps</code> | Displays a map for users to visualize the location that is being automatically recorded (<strong>Point</strong> only). | KoboCollect and web forms for mobile |
 | <code>placement-map</code> | Allows for manual selection of a location on a map (<strong>Point</strong> only). | KoboCollect and web forms for mobile |
 | <code>hide-input</code> | On computer, shows a larger map and hides other input fields (latitude, longitude, altitude, accuracy).<br><br>On mobile, only displays a button to record current location.<br><br>![Hide input advanced appearance](images/gps_questions/hide-input.png) | Web forms only |
+| `satellite` | Satellite and aerial imagery. | Web forms only |
+| `terrain` | Topographic map showing elevation, contour lines, and terrain features. | Web forms only |
+| `streets` | Standard OpenStreetMap showing roads, buildings, and other geographic features. | Web forms only |
 
 <p class="note">
 <strong>Note:</strong> If you are using web forms and want to record GPS location automatically without allowing respondents to manually select or enter coordinates, consider using the <code>background-geopoint</code> <a href="https://support.kobotoolbox.org/metadata_xls.html">metadata question</a>.
