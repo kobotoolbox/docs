@@ -144,4 +144,4 @@ The following appearances can be applied across question types rather than being
 | **Appearance** | **Description** | **Compatibility** |
 | :--- | :--- | :--- |
 | `no-print` | Excludes the question or question group from the printed version of the form without affecting its visibility during data collection. | Web forms only |
-| `w1`, `w2`, `w3`, etc. | Defines the relative width of a question or question group when using the <a href="https://support.kobotoolbox.org/form_style_xls.html" class="reference">Grid theme</a>. | Web forms only |
+| `w1`, `w2`, `w3`, etc. | Defines the [relative width](https://support.kobotoolbox.org/form_style_xls.html#setting-up-an-xlsform-for-theme-grid) of a question or question group when using `theme-grid`. | Web forms only |
