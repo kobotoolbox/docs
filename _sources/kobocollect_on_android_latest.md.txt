@@ -1,5 +1,5 @@
 # Setting up the KoboCollect app
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/6f05aaa00b0eaf39e8ec1db4a6529a491fb1c551/source/kobocollect_on_android_latest.md" class="reference">23 Apr 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/8a7d81d52dbda485355a6bb78692296ab05fde9e/source/kobocollect_on_android_latest.md" class="reference">12 Dec 2026</a>
 
 
 <iframe src="https://www.youtube.com/embed/qC2Bz8jZkIM?si=xSyTOxOMR6nE8tum" style="width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
@@ -97,7 +97,7 @@ To configure other devices using the QR code:
 If the setup is successful, the app will be configured automatically.
 
 <p class="note">
-    <strong>Note:</strong> The QR code contains your account credentials, including your password. Anyone who scans it will have the same access permissions as the account it was generated from. If you only want someone to collect data (e.g., an enumerator), <strong>make sure the account used to generate the QR code does not have permissions to view, edit, or delete data.</strong> To keep your data safe, avoid sharing QR codes from accounts with full access.
+    <strong>Note:</strong> The QR code may contain your account credentials, including your password. Anyone who scans it will have the same access permissions as the account it was generated from. If you only want someone to collect data (e.g., an enumerator), <strong>make sure the account used to generate the QR code does not have permissions to view, edit, or delete data.</strong> To keep your data safe, avoid sharing QR codes from accounts with full access.
 </p>
 
 ### Setting up multiple projects in KoboCollect

@@ -8,6 +8,6 @@
 1. [Viewing and validating your data](viewing_validating_data.md) (12 Dec 2026)
 1. [Media questions in KoboToolbox](photo_audio_video_file.md) (12 Dec 2026)
 1. [Question appearances in XLSForm](appearances_xls.md) (12 Dec 2026)
+1. [Setting up the KoboCollect app](kobocollect_on_android_latest.md) (12 Dec 2026)
 1. [Adding form metadata in the Formbuilder](form_meta.md) (12 Dec 2026)
 1. [Exporting and downloading your data](export_download.md) (12 Dec 2026)
-1. [Advanced options for exporting data](advanced_export.md) (11 Dec 2026)
