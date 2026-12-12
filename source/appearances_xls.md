@@ -135,3 +135,13 @@ Barcode questions allow users to [scan a QR code](https://support.kobotoolbox.or
 | Appearance | Description | Compatibility |
 | :--- | :--- | :--- |
 | `hidden-answer` | Hides the scanned barcode value. | KoboCollect only |
+
+
+### All question types
+
+The following appearances can be applied across question types rather than being limited to a specific type of question.
+
+| **Appearance** | **Description** | **Compatibility** |
+| :--- | :--- | :--- |
+| `no-print` | Excludes the question or question group from the printed version of the form without affecting its visibility during data collection. | Web forms only |
+| `w1`, `w2`, `w3`, etc. | Defines the relative width of a question or question group when using the <a href="https://support.kobotoolbox.org/form_style_xls.html" class="reference">Grid theme</a>. | Web forms only |
