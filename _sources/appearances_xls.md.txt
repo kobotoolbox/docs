@@ -1,5 +1,5 @@
 # Question appearances in XLSForm
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/9c69366d98a834d18d0284e5cc12bafde903278f/source/appearances_xls.md" class="reference">6 May 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/c847915d947588f16bb0a707aaa6471faa45db6e/source/appearances_xls.md" class="reference">12 Dec 2026</a>
 
 Question appearances allow you to customize how questions are displayed in the form and the type of responses they collect. This article explains how to add question appearances in XLSForm and lists common appearances by question type. 
 
@@ -109,9 +109,9 @@ GPS questions are used to [capture the geographic coordinates](https://support.k
 
 | Appearance | Description | Compatibility |
 | :--- | :--- | :--- |
-| `maps` | Displays a map for users to visualize the location that is being automatically recorded (`geopoint` only). | KoboCollect only (included in default web form appearance)  |
-| `placement-map` | Allows for manual selection of a location on a map (`geopoint` only). | KoboCollect only (included in default web form appearance)  |
-| `hide-input` | Shows a larger map and hides other input fields (latitude, longitude, altitude, accuracy). | Web forms only |
+| `maps` | Displays a map for users to visualize the location that is being automatically recorded (`geopoint` only). | KoboCollect and web forms for mobile  |
+| `placement-map` | Allows for manual selection of a location on a map (`geopoint` only). | KoboCollect and web forms for mobile  |
+| `hide-input` | On computer, shows a larger map and hides other input fields (latitude, longitude, altitude, accuracy). On mobile, only displays a button to record current location. | Web forms only |
 
 
 ### Image question type
