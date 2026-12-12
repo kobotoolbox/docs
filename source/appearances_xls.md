@@ -81,7 +81,7 @@ Text questions allow users to [collect open-ended responses](https://support.kob
 
 | Appearance | Description | Compatibility |
 | :--- | :--- | :--- |
-| `numbers` | Displays a numeric keyboard instead of a text keyboard (e.g., to collect phone numbers). | KoboCollect only |
+| `numbers` | Displays a numeric keyboard instead of a text keyboard (e.g., to collect phone numbers). | KoboCollect and web forms on mobile |
 | `multiline` | Displays a larger text box for longer text responses. | Web forms and KoboCollect |
 | `url` | Displays a clickable URL under the question text and makes the question read-only. Requires entering a URL in the question's `default` column, or in the `calculation` column if the URL includes dynamic values. Also works with `note` questions. | Web forms and KoboCollect |
 | `masked` | Masks text entered by the respondent (e.g., a password or confidential information). | KoboCollect only |
