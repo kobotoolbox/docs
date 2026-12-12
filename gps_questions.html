@@ -182,7 +182,7 @@
           
   <section id="gps-questions-in-kobotoolbox">
 <h1>GPS questions in KoboToolbox<a class="headerlink" href="#gps-questions-in-kobotoolbox" title="Link to this heading">¶</a></h1>
-<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/a68580936d5d052e4185919b53f2471058030023/source/gps_questions.md" class="reference">17 Jul 2026</a></p>
+<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/950a083c4776404ec123632eb83402598624d2e2/source/gps_questions.md" class="reference">12 Dec 2026</a></p>
 <p>GPS questions are used to <strong>collect geographic coordinates and spatial data</strong> during data collection. They allow you to capture precise locations, map routes, or define areas directly within your form. These question types are useful for activities such as mapping infrastructure, tracking field visits, monitoring environmental sites, or recording service locations.</p>
 <p>This article explains the available GPS question types in the Formbuilder, how to add and configure them, the differences in behavior between web forms and KoboCollect, and the advanced appearance options available for collecting location data.</p>
 <p class="note">
@@ -228,8 +228,8 @@
 <h2>Appearances of GPS questions<a class="headerlink" href="#appearances-of-gps-questions" title="Link to this heading">¶</a></h2>
 <p>The table below displays the default appearances for GPS questions:</p>
 <p><img alt="Default appearances of GPS questions" src="_images/table5.png" /></p>
-<p>In <strong>web forms</strong>, respondents can select a location directly on the map, search for an address, or manually enter GPS coordinates.</p>
-<p>In <strong>KoboCollect</strong>, the device’s current location is recorded automatically, and manual selection or coordinate entry is not available by default.</p>
+<p>When using <strong>web forms on a computer</strong>, respondents can select a location directly on the map, search for an address, or manually enter GPS coordinates.</p>
+<p>When using <strong>KoboCollect</strong> and <strong>web forms on mobile devices</strong>, pressing the button automatically records the device’s current location. Manually selecting a location or entering coordinates is not available by default.</p>
 <p class="note">
 To learn more about GPS data collection behaviors in web forms and KoboCollect, see <a href="https://support.kobotoolbox.org/collect_gps.html">Collecting GPS data with KoboToolbox</a>.
 </p>
@@ -253,14 +253,14 @@ To learn more about GPS data collection behaviors in web forms and KoboCollect, 
 <tbody>
 <tr class="row-even"><td class="text-left"><p><code>maps</code></p></td>
 <td class="text-left"><p>Displays a map for users to visualize the location that is being automatically recorded (<strong>Point</strong> only).</p></td>
-<td class="text-left"><p>KoboCollect only (included in default web form appearance)</p></td>
+<td class="text-left"><p>KoboCollect and web forms for mobile</p></td>
 </tr>
 <tr class="row-odd"><td class="text-left"><p><code>placement-map</code></p></td>
 <td class="text-left"><p>Allows for manual selection of a location on a map (<strong>Point</strong> only).</p></td>
-<td class="text-left"><p>KoboCollect only (included in default web form appearance)</p></td>
+<td class="text-left"><p>KoboCollect and web forms for mobile</p></td>
 </tr>
 <tr class="row-even"><td class="text-left"><p><code>hide-input</code></p></td>
-<td class="text-left"><p>Shows a larger map and hides other input fields (latitude, longitude, altitude, accuracy).<br><img alt="Hide input advanced appearance" src="_images/hide-input.png" /></p></td>
+<td class="text-left"><p>On computer, shows a larger map and hides other input fields (latitude, longitude, altitude, accuracy).<br><br>On mobile, only displays a button to record current location.<br><br><img alt="Hide input advanced appearance" src="_images/hide-input.png" /></p></td>
 <td class="text-left"><p>Web forms only</p></td>
 </tr>
 </tbody>
