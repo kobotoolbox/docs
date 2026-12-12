@@ -1,5 +1,5 @@
 # Text questions in KoboToolbox
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/6f05aaa00b0eaf39e8ec1db4a6529a491fb1c551/source/text_questions.md" class="reference">23 Apr 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/3e5511bacecef966c1a2123167b670be5937df81/source/text_questions.md" class="reference">12 Dec 2026</a>
 
 The **Text** question type in KoboToolbox allows respondents to enter open-ended responses in their own words. It is best used when the range of possible answers is not predefined, such as when collecting names, descriptions, explanations, or general feedback. 
 
