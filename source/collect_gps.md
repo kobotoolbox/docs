@@ -51,14 +51,12 @@ GPS data can be collected in both [web forms](https://support.kobotoolbox.org/da
 
 ### Web forms
 
-When using web forms, respondents can enter GPS data in several ways:
+When using **web forms on a computer**, respondents can enter GPS data in several ways:
 
 - Detect the current location of the device
 - Select a location directly on the map
 - Search for an address
 - Manually enter GPS coordinates
-
-For line and area questions, respondents can add multiple points on the map to create a route or polygon. 
 
 ![GPS location](images/collect_gps/webform.png)
 
@@ -67,7 +65,11 @@ For line and area questions, respondents can add multiple points on the map to c
 You can detect the current location of the device by clicking on the <strong>location target button</strong> in the top right corner, next to the search bar.
 </p>
 
-You can use [appearances](https://support.kobotoolbox.org/gps_questions.html#advanced-appearances) to change how the GPS question is displayed in web forms, specifically to hide the input fields for GPS coordinates. However, web forms do not allow you to fully prevent manual location selection. If you want to collect a location automatically without allowing manual selection, use **background-geopoint** instead.
+When using **web forms on mobile devices**, the map and address search bar are not displayed by default. Respondents can detect the current location of the device or manually enter GPS coordinates.
+
+For line and area questions, respondents can add multiple points on the map to create a route or polygon. 
+
+You can use [appearances](https://support.kobotoolbox.org/gps_questions.html#advanced-appearances) to customize how GPS questions are displayed, including hiding the coordinate input fields or displaying a map on mobile. To collect a location automatically without allowing manual selection, you can also use `background-geopoint`.
 
 ### KoboCollect
 
