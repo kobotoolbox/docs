@@ -112,6 +112,9 @@ GPS questions are used to [capture the geographic coordinates](https://support.k
 | `maps` | Displays a map for users to visualize the location that is being automatically recorded (`geopoint` only). | KoboCollect and web forms for mobile  |
 | `placement-map` | Allows for manual selection of a location on a map (`geopoint` only). | KoboCollect and web forms for mobile  |
 | `hide-input` | On computer, shows a larger map and hides other input fields (latitude, longitude, altitude, accuracy). On mobile, only displays a button to record current location. | Web forms only |
+| `satellite` | Satellite and aerial imagery. | Web forms only |
+| `terrain` | Topographic map showing elevation, contour lines, and terrain features. | Web forms only |
+| `streets` | Standard OpenStreetMap showing roads, buildings, and other geographic features. | Web forms only |
 
 
 ### Image question type
