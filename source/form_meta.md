@@ -1,5 +1,5 @@
 # Adding form metadata in the Formbuilder
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/f9505957f3c05e8b2fe5cd0c58727a7e156a6bd0/source/form_meta.md" class="reference">6 Oct 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/db40046203f7d220ba706f0a594c764a5f949ccc/source/form_meta.md" class="reference">12 Dec 2026</a>
 
 Metadata questions automatically gather information about the data collection process, such as the date, time, and device used, without requiring input from the respondent. You can also record audio in the background during data collection.
 
