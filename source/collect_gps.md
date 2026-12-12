@@ -69,7 +69,11 @@ When using **web forms on mobile devices**, the map and address search bar are n
 
 For **line** and **area** questions, respondents can add multiple points on the map to create a route or polygon. They can also click the gray, underlined **KML** link to open a text box and paste KML coordinates.
 
-You can use [appearances](https://support.kobotoolbox.org/gps_questions.html#advanced-appearances) to customize how GPS questions are displayed, including hiding the coordinate input fields or displaying a map on mobile. To collect a location automatically without allowing manual selection, you can also use `background-geopoint`.
+<p class="note">
+  <strong>Note:</strong> The default map in web forms is the Humanitarian OpenStreetMap basemap, which emphasizes infrastructure, roads, buildings, and essential services.
+</p>
+
+You can use [appearances](https://support.kobotoolbox.org/gps_questions.html#advanced-appearances) to customize how GPS questions are displayed, including hiding the coordinate input fields, displaying a map on mobile, or changing the baseman. To collect a location automatically without allowing manual selection, you can also use `background-geopoint`.
 
 ### KoboCollect
 
