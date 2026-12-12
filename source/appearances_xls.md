@@ -1,5 +1,5 @@
 # Question appearances in XLSForm
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/acdbc307ac645fa7f3635a700fc50e33c614dc3b/source/appearances_xls.md" class="reference">12 Dec 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/2309bf41d081f446e0d1c2b2f550e562b21e48f4/source/appearances_xls.md" class="reference">12 Dec 2026</a>
 
 Question appearances allow you to customize how questions are displayed in the form and the type of responses they collect. This article explains how to add question appearances in XLSForm and lists common appearances by question type. 
 
