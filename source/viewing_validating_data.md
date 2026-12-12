@@ -44,7 +44,7 @@ Above the data table, you can configure the following settings:
 Within the data table, you can click a column header and select <i class="k-icon-qt-hidden"></i> **Hide field** to remove fields you do not need, or <i class="k-icon-freeze"></i> **Freeze field** to keep a frequently used field visible while you scroll.
 
 <p class="note">
-<strong>Note:</strong> These settings affect the <strong>Table</strong> view for all project users.
+<strong>Note:</strong> These settings only affect the <strong>Table</strong> view for your current session.
 </p>
 
 ### Navigating the data table
