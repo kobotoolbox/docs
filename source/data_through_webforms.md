@@ -76,6 +76,8 @@ The printed version includes all questions and guidance hints, regardless of any
 
 ![Click print icon to print form](images/data_through_webforms/print.png)
 
+To **exclude specific questions from the printed version** of your form, apply the `no-print` appearance to the question or question group. This hides the question or group when printing without affecting its visibility during data collection.
+
 ## Collecting data with web forms
 
 After opening the form, users can complete it directly in their browser. 
