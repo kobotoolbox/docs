@@ -73,8 +73,8 @@ Available appearances for **Photo** questions include:
 | `signature`    | Allows the user to capture a signature by signing directly on the device's screen (e.g., for forms that require a digital signature for verification). |
 | `draw`         | Enables users to sketch or create drawings directly on the device’s screen (e.g., to capture illustrations or hand-drawn maps). |
 | `annotate`     | Allows the user to annotate an image by drawing or writing on it. |
-| `new` (other)         | Prompts the user to take a new picture using the device camera (only available when using KoboCollect). |
-| `new-front` (other)    | Prompts the user to take a new picture using the device's front-facing camera (only available when using KoboCollect). |
+| `new` (other)         | Prompts the user to take a new picture using the device camera (not supported on computers). |
+| `new-front` (other)    | Prompts the user to take a new picture using the device's front-facing camera (not supported on computers). |
 
 For **Barcode / QR Code** questions, there is only one advanced appearance available:
 
