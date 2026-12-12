@@ -45,7 +45,7 @@ The following appearances are available for text questions:
 | Appearance | Description | Compatibility |
 |:---|:---|:---|
 | `multiline` | Displays a larger text box for longer text responses.<br>![Multiline appearance](images/text_questions/multiline.png) | Web forms and KoboCollect |
-| `numbers` | Displays a numeric keyboard instead of a text keyboard (e.g., to collect phone numbers).<br>![Number appearance](images/text_questions/numbers.png)  | KoboCollect only |
+| `numbers` | Displays a numeric keyboard instead of a text keyboard (e.g., to collect phone numbers).<br>![Number appearance](images/text_questions/numbers.png)  | KoboCollect and web forms on mobile |
 | `url` (other) | Displays a clickable URL (web forms) or **Open URL** button (KoboCollect) under the question text and makes the question read-only. Enter the URL in the question's **Default Response** setting.<br>![URL appearance](images/text_questions/url.png) | Web forms and KoboCollect |
 | `masked` (other) | Masks text entered by the respondent (e.g., a password or confidential information).<br>![Masked appearance](images/text_questions/masked.png) | KoboCollect only |
 
