@@ -1,0 +1,658 @@
+[
+  {
+    "id": "select-from-image",
+    "category": "form-design",
+    "text": {
+      "en": "Respondents can answer a question by tapping part of an image."
+    },
+    "article": "select_from_image.html"
+  },
+  {
+    "id": "select-from-map",
+    "category": "form-design",
+    "text": {
+      "en": "In KoboCollect, respondents can choose from locations marked on a map."
+    },
+    "article": "select_from_map_xls.html#map-selection-in-kobocollect"
+  },
+  {
+    "id": "capture-signatures",
+    "category": "form-design",
+    "text": {
+      "en": "Respondents can sign your form directly on the screen."
+    },
+    "article": "photo_audio_video_file.html#advanced-appearances"
+  },
+  {
+    "id": "annotate-photos",
+    "category": "form-design",
+    "text": {
+      "en": "Respondents can draw or write on photos in your form."
+    },
+    "article": "photo_audio_video_file.html#advanced-appearances"
+  },
+  {
+    "id": "mask-responses",
+    "category": "form-design",
+    "text": {
+      "en": "KoboCollect can hide sensitive answers as people type them."
+    },
+    "article": "appearances_xls.html#text-question-type"
+  },
+  {
+    "id": "clickable-links",
+    "category": "form-design",
+    "text": {
+      "en": "You can add clickable links to your form."
+    },
+    "article": "appearances_xls.html#text-question-type"
+  },
+  {
+    "id": "side-by-side-questions",
+    "category": "form-design",
+    "text": {
+      "en": "You can display questions side by side in web forms."
+    },
+    "article": "form_style.html#setting-up-question-widths-for-the-grid-theme"
+  },
+  {
+    "id": "dynamic-repeat-count",
+    "category": "form-design",
+    "text": {
+      "en": "Your form can use an earlier answer to decide how many times to repeat a group of questions."
+    },
+    "article": "repeat_groups_xls.html#setting-repeat-counts"
+  },
+  {
+    "id": "cascading-selects",
+    "category": "form-design",
+    "text": {
+      "en": "Your form can show different answer choices based on a previous answer."
+    },
+    "article": "cascading_select.html"
+  },
+  {
+    "id": "link-projects",
+    "category": "form-design",
+    "text": {
+      "en": "Your form can automatically fill in answers using data from another KoboToolbox project."
+    },
+    "article": "dynamic_data_attachment_formbuilder.html#dynamically-linking-projects-in-the-formbuilder"
+  },
+  {
+    "id": "link-previous-submissions",
+    "category": "form-design",
+    "text": {
+      "en": "Your form can reuse data from earlier submissions to the same form."
+    },
+    "article": "dynamic_data_attachment_formbuilder.html#dynamically-linking-a-form-to-itself"
+  },
+  {
+    "id": "custom-submission-message",
+    "category": "form-design",
+    "text": {
+      "en": "You can customize the message respondents see after submitting a web form."
+    },
+    "article": "custom_submission_message.html#configuring-a-custom-submission-message"
+  },
+  {
+    "id": "conditional-submission-message",
+    "category": "form-design",
+    "text": {
+      "en": "You can tailor a web form’s confirmation message to each respondent’s answers."
+    },
+    "article": "custom_submission_message.html#using-conditional-statements"
+  },
+  {
+    "id": "reuse-question-groups",
+    "category": "form-design",
+    "text": {
+      "en": "You can save a group of questions in your question library to reuse in other forms."
+    },
+    "article": "question_library.html#adding-questions-from-the-formbuilder"
+  },
+  {
+    "id": "form-templates",
+    "category": "form-design",
+    "text": {
+      "en": "You can save an entire form as a template for future projects."
+    },
+    "article": "question_library.html#creating-a-template"
+  },
+  {
+    "id": "public-collections",
+    "category": "form-design",
+    "text": {
+      "en": "You can reuse questions that other organizations share in the KoboToolbox question library."
+    },
+    "article": "using_public_collections.html#using-questions-from-a-public-collection"
+  },
+  {
+    "id": "web-form-language",
+    "category": "data-collection",
+    "text": {
+      "en": "You can share a link that opens your web form in a specific language."
+    },
+    "article": "data_through_webforms.html#opening-the-form-in-a-specific-language"
+  },
+  {
+    "id": "prefill-web-form",
+    "category": "data-collection",
+    "text": {
+      "en": "You can share a web form link with some answers already filled in."
+    },
+    "article": "data_through_webforms.html#prefilling-a-field-from-the-web-link"
+  },
+  {
+    "id": "redirect-after-submission",
+    "category": "data-collection",
+    "text": {
+      "en": "You can direct respondents to another website after they submit a web form."
+    },
+    "article": "data_through_webforms.html#redirecting-users-to-another-webpage-after-submission"
+  },
+  {
+    "id": "offline-web-forms",
+    "category": "data-collection",
+    "text": {
+      "en": "You can collect data offline in a web browser, even on an iPhone."
+    },
+    "article": "data_through_webforms.html#offline-data-collection"
+  },
+  {
+    "id": "scan-codes",
+    "category": "data-collection",
+    "text": {
+      "en": "You can scan barcodes and QR codes to answer questions in KoboCollect."
+    },
+    "article": "photo_audio_video_file.html#adding-media-questions-in-the-formbuilder"
+  },
+  {
+    "id": "limit-photo-size",
+    "category": "data-collection",
+    "text": {
+      "en": "Your form can automatically reduce the file size of photos."
+    },
+    "article": "photo_audio_video_file.html#lowering-image-sizes"
+  },
+  {
+    "id": "background-audio",
+    "category": "data-collection",
+    "text": {
+      "en": "With the respondent’s consent, you can record audio in the background during an interview."
+    },
+    "article": "form_meta.html#enabling-background-audio-recording"
+  },
+  {
+    "id": "question-timing",
+    "category": "data-collection",
+    "text": {
+      "en": "KoboCollect can track how long data collectors spend on each question."
+    },
+    "article": "form_meta.html#audit-metadata-question"
+  },
+  {
+    "id": "start-end-times",
+    "category": "data-collection",
+    "text": {
+      "en": "Your form can automatically record when an interview starts and ends."
+    },
+    "article": "form_meta.html#adding-metadata-questions-in-the-formbuilder"
+  },
+  {
+    "id": "automatic-form-updates",
+    "category": "data-collection",
+    "text": {
+      "en": "KoboCollect can download updated versions of your forms automatically."
+    },
+    "article": "kobocollect_settings.html#form-management-settings"
+  },
+  {
+    "id": "protect-settings",
+    "category": "data-collection",
+    "text": {
+      "en": "You can protect selected KoboCollect settings with a password."
+    },
+    "article": "kobocollect_settings.html#set-admin-password"
+  },
+  {
+    "id": "project-colors",
+    "category": "data-collection",
+    "text": {
+      "en": "You can give each project a different color in KoboCollect."
+    },
+    "article": "kobocollect_settings.html#project-display-settings"
+  },
+  {
+    "id": "no-print",
+    "category": "data-collection",
+    "text": {
+      "en": "You can hide questions from printed copies of a web form."
+    },
+    "article": "data_through_webforms.html#printing-a-web-form"
+  },
+  {
+    "id": "collapse-groups",
+    "category": "data-collection",
+    "text": {
+      "en": "You can set sections of a web form to appear closed until respondents open them."
+    },
+    "article": "group_repeat.html#collapsing-question-groups"
+  },
+  {
+    "id": "own-submissions",
+    "category": "data-and-project-management",
+    "text": {
+      "en": "You can let data collectors view and edit only their own submissions."
+    },
+    "article": "managing_permissions.html#user-based-permissions"
+  },
+  {
+    "id": "filter-submission-access",
+    "category": "data-and-project-management",
+    "text": {
+      "en": "You can control who sees a submission based on the answer to a form question."
+    },
+    "article": "managing_permissions.html#condition-based-permissions"
+  },
+  {
+    "id": "validate-without-editing",
+    "category": "data-and-project-management",
+    "text": {
+      "en": "You can let reviewers approve submissions without giving them permission to edit answers."
+    },
+    "article": "managing_permissions.html#setting-user-level-permissions"
+  },
+  {
+    "id": "bulk-edit",
+    "category": "data-and-project-management",
+    "text": {
+      "en": "You can edit several submissions at once in KoboToolbox."
+    },
+    "article": "editing_deleting_data.html#editing-multiple-submissions-in-bulk"
+  },
+  {
+    "id": "project-history",
+    "category": "data-and-project-management",
+    "text": {
+      "en": "You can check who changed your KoboToolbox project and when."
+    },
+    "article": "activity_logs.html#project-history-logs"
+  },
+  {
+    "id": "account-access",
+    "category": "data-and-project-management",
+    "text": {
+      "en": "You can check when and where someone signed in to your KoboToolbox account."
+    },
+    "article": "activity_logs.html#account-access-logs"
+  },
+  {
+    "id": "export-selected-questions",
+    "category": "data-and-project-management",
+    "text": {
+      "en": "You can download responses to just the questions you choose."
+    },
+    "article": "advanced_export.html#selecting-data-fields-for-export"
+  },
+  {
+    "id": "export-choice-columns",
+    "category": "data-and-project-management",
+    "text": {
+      "en": "For questions that allow multiple answers, you can export each choice as a separate spreadsheet column."
+    },
+    "article": "advanced_export.html#export-options-for-multiple-select-questions"
+  },
+  {
+    "id": "export-media-links",
+    "category": "data-and-project-management",
+    "text": {
+      "en": "You can include links to photos and recordings when you download your data."
+    },
+    "article": "advanced_export.html#additional-data-format-options"
+  },
+  {
+    "id": "heatmap",
+    "category": "data-visualization-and-analysis",
+    "text": {
+      "en": "A heatmap in KoboToolbox shows where submissions are concentrated."
+    },
+    "article": "mapping_gps.html#customizing-the-map"
+  },
+  {
+    "id": "map-by-response",
+    "category": "data-visualization-and-analysis",
+    "text": {
+      "en": "You can color-code points on a KoboToolbox map based on survey answers."
+    },
+    "article": "mapping_gps.html#disaggregating-points-by-survey-responses"
+  },
+  {
+    "id": "group-reports",
+    "category": "data-visualization-and-analysis",
+    "text": {
+      "en": "You can compare responses across groups in a KoboToolbox report."
+    },
+    "article": "creating_custom_reports.html#customizing-your-report"
+  },
+  {
+    "id": "custom-reports",
+    "category": "data-visualization-and-analysis",
+    "text": {
+      "en": "You can create several custom reports for one KoboToolbox project."
+    },
+    "article": "creating_custom_reports.html#creating-a-custom-report"
+  },
+  {
+    "id": "report-charts",
+    "category": "data-visualization-and-analysis",
+    "text": {
+      "en": "You can change chart types and colors in KoboToolbox reports."
+    },
+    "article": "creating_custom_reports.html#customizing-your-report"
+  },
+  {
+    "id": "transcribe-audio",
+    "category": "data-visualization-and-analysis",
+    "text": {
+      "en": "KoboToolbox can automatically turn audio responses into text."
+    },
+    "article": "transcription.html#transcribing-individual-audio-files"
+  },
+  {
+    "id": "manual-coding",
+    "category": "data-visualization-and-analysis",
+    "text": {
+      "en": "You can sort written responses into categories yourself in KoboToolbox."
+    },
+    "article": "qualitative_analysis.html#analyzing-your-data"
+  },
+  {
+    "id": "ai-categorization",
+    "category": "data-visualization-and-analysis",
+    "text": {
+      "en": "You can use AI in KoboToolbox to sort written responses into categories you choose."
+    },
+    "article": "qualitative_analysis.html#creating-analysis-questions"
+  },
+  {
+    "id": "ai-summaries",
+    "category": "data-visualization-and-analysis",
+    "text": {
+      "en": "You can use AI in KoboToolbox to summarize each response in a new column."
+    },
+    "article": "qualitative_analysis.html#creating-analysis-questions"
+  },
+  {
+    "id": "no-collapse",
+    "category": "question-appearances",
+    "text": {
+      "en": "You can keep sections of a web form open so respondents cannot collapse them."
+    },
+    "article": "grouping_questions_xls.html#appearance-settings-for-question-groups"
+  },
+  {
+    "id": "search-choices",
+    "category": "question-appearances",
+    "text": {
+      "en": "You can add a search box to a long list of answer choices."
+    },
+    "article": "appearances_xls.html#select-question-types"
+  },
+  {
+    "id": "star-ratings",
+    "category": "question-appearances",
+    "text": {
+      "en": "You can let respondents give a star rating in your form."
+    },
+    "article": "appearances_xls.html#range-question-type"
+  },
+  {
+    "id": "thermometer-scale",
+    "category": "question-appearances",
+    "text": {
+      "en": "You can display a rating scale as a thermometer in web forms."
+    },
+    "article": "appearances_xls.html#range-question-type"
+  },
+  {
+    "id": "auto-advance",
+    "category": "question-appearances",
+    "text": {
+      "en": "KoboCollect can move to the next question as soon as someone selects an answer."
+    },
+    "article": "appearances_xls.html#select-question-types"
+  },
+  {
+    "id": "choice-columns",
+    "category": "question-appearances",
+    "text": {
+      "en": "You can choose how many columns of answer choices your form displays."
+    },
+    "article": "appearances_xls.html#select-question-types"
+  },
+  {
+    "id": "likert-scale",
+    "category": "question-appearances",
+    "text": {
+      "en": "You can display answer choices on a scale from “Strongly disagree” to “Strongly agree.”"
+    },
+    "article": "appearances_xls.html#select-question-types"
+  },
+  {
+    "id": "numeric-keyboard",
+    "category": "question-appearances",
+    "text": {
+      "en": "You can show a number keypad for text questions in KoboCollect."
+    },
+    "article": "appearances_xls.html#text-question-type"
+  },
+  {
+    "id": "multiline-text",
+    "category": "question-appearances",
+    "text": {
+      "en": "You can give respondents a larger text box for longer answers."
+    },
+    "article": "appearances_xls.html#text-question-type"
+  },
+  {
+    "id": "alternative-calendars",
+    "category": "question-appearances",
+    "text": {
+      "en": "You can choose which calendar people use to enter dates in KoboCollect."
+    },
+    "article": "appearances_xls.html#date-question-type"
+  },
+  {
+    "id": "freehand-drawing",
+    "category": "question-appearances",
+    "text": {
+      "en": "Respondents can draw their answers directly in your form."
+    },
+    "article": "appearances_xls.html#image-question-type"
+  },
+  {
+    "id": "require-new-photo",
+    "category": "question-appearances",
+    "text": {
+      "en": "You can require a new photo in KoboCollect instead of allowing an existing one."
+    },
+    "article": "appearances_xls.html#image-question-type"
+  },
+  {
+    "id": "front-camera",
+    "category": "question-appearances",
+    "text": {
+      "en": "You can set a photo question in KoboCollect to open the front camera."
+    },
+    "article": "appearances_xls.html#image-question-type"
+  },
+  {
+    "id": "hide-barcode",
+    "category": "question-appearances",
+    "text": {
+      "en": "KoboCollect can hide the text or number it reads from a barcode."
+    },
+    "article": "appearances_xls.html#barcode-question-type"
+  },
+  {
+    "id": "randomize-choices",
+    "category": "form-logic-and-question-settings",
+    "text": {
+      "en": "Your form can shuffle the order of answer choices."
+    },
+    "article": "question_options_xls.html#common-question-parameters"
+  },
+  {
+    "id": "repeat-random-order",
+    "category": "form-logic-and-question-settings",
+    "text": {
+      "en": "Your form can use the same shuffled list of choices for several questions."
+    },
+    "article": "question_options_xls.html#common-question-parameters"
+  },
+  {
+    "id": "last-saved-response",
+    "category": "form-logic-and-question-settings",
+    "text": {
+      "en": "Your form can fill in an answer from the last entry saved for that form on the same device."
+    },
+    "article": "question_options_xls.html#using-values-from-the-last-saved-record"
+  },
+  {
+    "id": "conditional-read-only",
+    "category": "form-logic-and-question-settings",
+    "text": {
+      "en": "You can use an earlier answer to control whether respondents can edit a field."
+    },
+    "article": "question_options_xls.html#additional-question-options"
+  },
+  {
+    "id": "guidance-hints",
+    "category": "form-logic-and-question-settings",
+    "text": {
+      "en": "You can add instructions that data collectors can open under a question."
+    },
+    "article": "question_options_xls.html#question-hints"
+  },
+  {
+    "id": "range-intervals",
+    "category": "form-logic-and-question-settings",
+    "text": {
+      "en": "You can set where a number scale starts and ends and how much each step adds."
+    },
+    "article": "question_options_xls.html#common-question-parameters"
+  },
+  {
+    "id": "audio-quality",
+    "category": "form-logic-and-question-settings",
+    "text": {
+      "en": "You can lower the recording quality in your form to make audio files smaller."
+    },
+    "article": "question_options_xls.html#common-question-parameters"
+  },
+  {
+    "id": "capture-accuracy",
+    "category": "gps-and-mapping",
+    "text": {
+      "en": "You can choose how accurate a GPS reading must be before your form saves it automatically."
+    },
+    "article": "question_options_xls.html#common-question-parameters"
+  },
+  {
+    "id": "accuracy-warning",
+    "category": "gps-and-mapping",
+    "text": {
+      "en": "Your form can warn data collectors when a GPS reading is too imprecise."
+    },
+    "article": "question_options_xls.html#common-question-parameters"
+  },
+  {
+    "id": "manual-map-location",
+    "category": "gps-and-mapping",
+    "text": {
+      "en": "Respondents can mark a location on a map without being there."
+    },
+    "article": "appearances_xls.html#gps-question-types"
+  },
+  {
+    "id": "satellite-map",
+    "category": "gps-and-mapping",
+    "text": {
+      "en": "You can show satellite images on a map in a web form."
+    },
+    "article": "appearances_xls.html#gps-question-types"
+  },
+  {
+    "id": "terrain-map",
+    "category": "gps-and-mapping",
+    "text": {
+      "en": "You can show hills and elevation on a map in a web form."
+    },
+    "article": "appearances_xls.html#gps-question-types"
+  },
+  {
+    "id": "map-provider",
+    "category": "gps-and-mapping",
+    "text": {
+      "en": "You can choose which map provider KoboCollect uses."
+    },
+    "article": "kobocollect_settings.html#maps-settings"
+  },
+  {
+    "id": "wifi-only",
+    "category": "kobocollect-settings",
+    "text": {
+      "en": "You can set KoboCollect to send completed forms automatically only over Wi-Fi."
+    },
+    "article": "kobocollect_settings.html#form-management-settings"
+  },
+  {
+    "id": "delete-after-send",
+    "category": "kobocollect-settings",
+    "text": {
+      "en": "KoboCollect can remove forms and media from the device after a successful upload."
+    },
+    "article": "kobocollect_settings.html#form-management-settings"
+  },
+  {
+    "id": "validation-timing",
+    "category": "kobocollect-settings",
+    "text": {
+      "en": "KoboCollect can check answers after each page or at the end of the form."
+    },
+    "article": "kobocollect_settings.html#form-management-settings"
+  },
+  {
+    "id": "font-size",
+    "category": "kobocollect-settings",
+    "text": {
+      "en": "You can make text larger in KoboCollect."
+    },
+    "article": "kobocollect_settings.html#user-interface-settings"
+  },
+  {
+    "id": "guidance-display",
+    "category": "kobocollect-settings",
+    "text": {
+      "en": "You can choose whether KoboCollect shows question instructions always, on request, or never."
+    },
+    "article": "kobocollect_settings.html#form-management-settings"
+  },
+  {
+    "id": "external-audio",
+    "category": "kobocollect-settings",
+    "text": {
+      "en": "You can use a separate app to record audio answers in KoboCollect."
+    },
+    "article": "kobocollect_settings.html#form-management-settings"
+  },
+  {
+    "id": "reconfigure-qr",
+    "category": "kobocollect-settings",
+    "text": {
+      "en": "You can scan a QR code to replace the current project in KoboCollect with another one."
+    },
+    "article": "kobocollect_settings.html#project-management"
+  }
+]
