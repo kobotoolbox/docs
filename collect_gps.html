@@ -182,7 +182,7 @@
           
   <section id="collecting-gps-data-with-kobotoolbox">
 <h1>Collecting GPS data with KoboToolbox<a class="headerlink" href="#collecting-gps-data-with-kobotoolbox" title="Link to this heading">¶</a></h1>
-<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/75a01d18e539cff0694a03ac2ffe032abb6a14d5/source/collect_gps.md" class="reference">23 Apr 2026</a></p>
+<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/019015eac5a0425fccf1f7022612948579387537/source/collect_gps.md" class="reference">12 Dec 2026</a></p>
 <p>KoboToolbox allows you to collect GPS data in your forms, including when working offline. GPS questions can capture <strong>a single location, a route, or an area</strong> during data collection. This is useful for tasks such as mapping infrastructure, tracking field visits, monitoring environmental sites, or recording service locations. GPS data can be collected using both <a class="reference external" href="https://support.kobotoolbox.org/data_through_webforms.html">web forms</a> and <a class="reference external" href="https://support.kobotoolbox.org/data_collection_kobocollect.html">KoboCollect</a>.</p>
 <p>This article explains how to collect GPS data in KoboToolbox, including the available GPS question types, how GPS data is collected in web forms and KoboCollect, how to use GPS data in advanced form logic, how to manage GPS data in KoboToolbox, and how to troubleshoot common GPS issues.</p>
 <section id="setting-up-your-form-to-collect-gps-data">
@@ -259,20 +259,21 @@ To learn more about setting up select from map questions, see <a href="https://s
 <p>GPS data can be collected in both <a class="reference external" href="https://support.kobotoolbox.org/data_through_webforms.html">web forms</a> and the <a class="reference external" href="https://support.kobotoolbox.org/data_collection_kobocollect.html">KoboCollect</a> app, but the collection process differs between them.</p>
 <section id="web-forms">
 <h3>Web forms<a class="headerlink" href="#web-forms" title="Link to this heading">¶</a></h3>
-<p>When using web forms, respondents can enter GPS data in several ways:</p>
+<p>When using <strong>web forms on a computer</strong>, respondents can enter GPS data in several ways:</p>
 <ul class="simple">
 <li><p>Detect the current location of the device</p></li>
 <li><p>Select a location directly on the map</p></li>
 <li><p>Search for an address</p></li>
 <li><p>Manually enter GPS coordinates</p></li>
 </ul>
-<p>For line and area questions, respondents can add multiple points on the map to create a route or polygon.</p>
 <p><img alt="GPS location" src="_images/webform.png" /></p>
 <p class="note">
 <strong>Note:</strong>
 You can detect the current location of the device by clicking on the <strong>location target button</strong> in the top right corner, next to the search bar.
 </p>
-<p>You can use <a class="reference external" href="https://support.kobotoolbox.org/gps_questions.html#advanced-appearances">appearances</a> to change how the GPS question is displayed in web forms, specifically to hide the input fields for GPS coordinates. However, web forms do not allow you to fully prevent manual location selection. If you want to collect a location automatically without allowing manual selection, use <strong>background-geopoint</strong> instead.</p>
+<p>When using <strong>web forms on mobile devices</strong>, the map and address search bar are not displayed by default. Respondents can detect the current location of the device or manually enter GPS coordinates.</p>
+<p>For line and area questions, respondents can add multiple points on the map to create a route or polygon.</p>
+<p>You can use <a class="reference external" href="https://support.kobotoolbox.org/gps_questions.html#advanced-appearances">appearances</a> to customize how GPS questions are displayed, including hiding the coordinate input fields or displaying a map on mobile. To collect a location automatically without allowing manual selection, you can also use <code class="docutils literal notranslate"><span class="pre">background-geopoint</span></code>.</p>
 </section>
 <section id="kobocollect">
 <h3>KoboCollect<a class="headerlink" href="#kobocollect" title="Link to this heading">¶</a></h3>
