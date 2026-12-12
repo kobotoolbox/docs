@@ -1,5 +1,5 @@
 # Adding form metadata in the Formbuilder
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/f9505957f3c05e8b2fe5cd0c58727a7e156a6bd0/source/form_meta.md" class="reference">6 Oct 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/db40046203f7d220ba706f0a594c764a5f949ccc/source/form_meta.md" class="reference">12 Dec 2026</a>
 
 Metadata questions automatically gather information about the data collection process, such as the date, time, and device used, without requiring input from the respondent. You can also record audio in the background during data collection.
 
@@ -20,8 +20,8 @@ Available metadata questions in the Formbuilder include:
 
 | Metadata | Description |
 |:---|:---|
-| start time | Records the exact time and date when a submission is started. |
-| end time | Records the date and time when a submission is finalized. |
+| start time | Records the exact time and date when a submission is started, in the timezone used by the data collection device or browser. |
+| end time | Records the date and time when a submission is finalized, in the timezone used by the data collection device or browser. |
 | today | Records the date of the submission. |
 | audit | Captures a [detailed log](https://support.kobotoolbox.org/form_meta.html#audit-metadata-question) of the interview process, including start time, end time, location, and user actions during the entire data collection process. This metadata question is not supported in web forms.|
 | username | In KoboCollect, records the username saved in the <a href="https://support.kobotoolbox.org/kobocollect_settings.html#user-and-device-identity-settings">KoboCollect app settings</a>. If no username is set, it records the one used to sign in to the server.<br>When using web forms, the account username is recorded only if <a href="https://support.kobotoolbox.org/project_sharing_settings.html#allowing-submissions-without-authentication">authentication is required</a>.<br><br><strong>Note:</strong> Because the <code>username</code> field can be edited in KoboCollect, it may not match the account used to authenticate to the server. To see which account submitted the data, refer to the system-generated <code>_submitted_by</code> field. |
