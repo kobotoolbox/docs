@@ -1,5 +1,5 @@
 # Media questions in KoboToolbox
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/e3fa9d239d6292c4cf64fe50a2d2efad6b0bbdc4/source/photo_audio_video_file.md" class="reference">12 Dec 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/e115e4559bcc8158e145bd1fd3bdaf5b306923ef/source/photo_audio_video_file.md" class="reference">12 Dec 2026</a>
 
 Many data collection projects require more than just quantitative data. KoboToolbox allows you to capture various media files from respondents, including photos, audio recordings, videos, and files, to provide key qualitative information and add visual and auditory depth to your datasets.
 
