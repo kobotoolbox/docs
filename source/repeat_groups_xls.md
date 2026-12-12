@@ -1,5 +1,5 @@
 # Repeat groups in XLSForm
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/02a1bed2694c4098f41fbfcae8437c3114c969ce/source/repeat_groups_xls.md" class="reference">11 Dec 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/9f729d62a2342588408012b7575834393dfd0988/source/repeat_groups_xls.md" class="reference">12 Dec 2026</a>
 
 Repeat groups in XLSForm allow you to ask the same set of questions multiple times within a form. This is especially useful when collecting similar information about several people, items, or events. 
 
