@@ -1,5 +1,5 @@
 # GPS questions in KoboToolbox
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/a68580936d5d052e4185919b53f2471058030023/source/gps_questions.md" class="reference">17 Jul 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/950a083c4776404ec123632eb83402598624d2e2/source/gps_questions.md" class="reference">12 Dec 2026</a>
 
 GPS questions are used to **collect geographic coordinates and spatial data** during data collection. They allow you to capture precise locations, map routes, or define areas directly within your form. These question types are useful for activities such as mapping infrastructure, tracking field visits, monitoring environmental sites, or recording service locations.
 
