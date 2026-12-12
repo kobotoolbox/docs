@@ -338,17 +338,16 @@
   /* ─── Initialisation ─────────────────────────────────────────────────────── */
 
   function init(allTips) {
-    if (!CONFIG.enabled) { console.log('[DYK] disabled'); return; }
-    if (!Array.isArray(allTips) || allTips.length === 0) { console.log('[DYK] no tips'); return; }
-    if (isDismissedThisWeek()) { console.log('[DYK] dismissed this week'); return; }
+    if (!CONFIG.enabled) return;
+    if (!Array.isArray(allTips) || allTips.length === 0) return;
+    if (isDismissedThisWeek()) return;
 
     // Block if another modal dialog is open.
-    if (document.querySelector('dialog[open], [aria-modal="true"]')) { console.log('[DYK] modal open'); return; }
+    if (document.querySelector('dialog[open], [aria-modal="true"]')) return;
 
     var lang = getLangCode();
     _eligibleTips = getEligibleTips(allTips, lang);
-    if (_eligibleTips.length === 0) { console.log('[DYK] no eligible tips'); return; }
-    console.log('[DYK] eligible tips:', _eligibleTips.length);
+    if (_eligibleTips.length === 0) return;
 
     var strings = getStrings();
     _cardEl = buildCard(strings);
@@ -451,7 +450,6 @@
     // Set delay to 1s when dyk_debug flag is in localStorage.
     var isDebug = safeGet(localStorage, 'kobodocs_dyk_debug') !== null;
     var delay = session.cardShownBefore ? 0 : (isDebug ? 1000 : CONFIG.displayDelayMs);
-    console.log('[DYK] showing card in', delay, 'ms, tip:', tip.id);
     session.cardShownBefore = true;
     saveSession();
 
@@ -488,19 +486,16 @@
       : '';
     var jsonUrl = rootUrl + '_static/data/did-you-know-tips.json';
 
-    console.log('[DYK] fetching', jsonUrl);
-
     fetch(jsonUrl)
       .then(function (response) {
         if (!response.ok) throw new Error('HTTP ' + response.status);
         return response.json();
       })
       .then(function (tips) {
-        console.log('[DYK] loaded', tips.length, 'tips, calling init()');
         init(tips);
       })
-      .catch(function (err) {
-        console.warn('[DYK] failed to load tips:', err);
+      .catch(function () {
+        // Fail silently – the rest of the page is unaffected.
       });
   });
 
