@@ -81,7 +81,6 @@ KoboToolbox CSV exports use semicolons (;) rather than commas as delimiters. If 
 
 <details>
 <summary><strong>Exports stuck in pending state or failed</strong></summary>
-<br>
 Export completion time depends on the number of submissions, form complexity, and current server load. Exports that take longer than 120 seconds may fail.
 <br><br>
 If your exports remain pending or fail:
@@ -122,11 +121,33 @@ For more information on expected changes to data structure when working with dif
 <br>
 
 <details>
+<summary><strong>Timestamps differ between the data table and exported data</strong></summary>
+In the data table, timestamps are displayed in the timezone of your browser. In data exports, <code>_submission_time</code> is expressed in UTC, while other timestamps (including <code>start</code> and <code>end</code>) use the timezone determined by the data collection device or browser.
+</details>
+
+<br>
+
+<details>
     <summary><strong>Timezone data getting lost in export</strong></summary>
     Excel time formats do not support timezone data. Therefore, any timezone data in the response value will be removed during XLS export. To retain this information, check the option to export dates as text values. 
 <br><br>
 For more information on this setting, see <a href="https://support.kobotoolbox.org/advanced_export.html">Advanced options for exporting data</a>.
 </details>
+
+<br>
+
+<details>
+<summary><strong>Submission time does not match end time</strong></summary>
+The <code>_submission_time</code> field records when the submission was received by the KoboToolbox server, while the <code>end</code> field records when the form was completed or last edited via web form.
+<br><br>
+Differences between these timestamps may be due to:
+<ul>
+  <li><strong>Timezone differences:</strong> The timestamps may use different timezones. Convert them to a common timezone before comparing them.</li>
+  <li><strong>Offline data collection:</strong> Forms completed offline are submitted to the server once an internet connection is available.</li>
+  <li><strong>Delayed submission:</strong> A form may have been completed or finalized before it was sent to the server.</li>
+  <li><strong>Device settings:</strong> Incorrect date, time, or timezone settings on the data collection device may result in inaccurate timestamps.</li>
+</ul>
+</details> 
 
 <br>
 
