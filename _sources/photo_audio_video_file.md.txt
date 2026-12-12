@@ -1,5 +1,5 @@
 # Media questions in KoboToolbox
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/491e7e76070ebe97cddb0d73b158433eba36c815/source/photo_audio_video_file.md" class="reference">6 Oct 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/e3fa9d239d6292c4cf64fe50a2d2efad6b0bbdc4/source/photo_audio_video_file.md" class="reference">12 Dec 2026</a>
 
 Many data collection projects require more than just quantitative data. KoboToolbox allows you to capture various media files from respondents, including photos, audio recordings, videos, and files, to provide key qualitative information and add visual and auditory depth to your datasets.
 
@@ -73,8 +73,8 @@ Available appearances for **Photo** questions include:
 | `signature`    | Allows the user to capture a signature by signing directly on the device's screen (e.g., for forms that require a digital signature for verification). |
 | `draw`         | Enables users to sketch or create drawings directly on the device’s screen (e.g., to capture illustrations or hand-drawn maps). |
 | `annotate`     | Allows the user to annotate an image by drawing or writing on it. |
-| `new` (other)         | Prompts the user to take a new picture using the device camera (only available when using KoboCollect). |
-| `new-front` (other)    | Prompts the user to take a new picture using the device's front-facing camera (only available when using KoboCollect). |
+| `new` (other)         | Prompts the user to take a new picture using the device camera (not supported on computers). |
+| `new-front` (other)    | Prompts the user to take a new picture using the device's front-facing camera (not supported on computers). |
 
 For **Barcode / QR Code** questions, there is only one advanced appearance available:
 
