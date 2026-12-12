@@ -1,5 +1,5 @@
 # Form metadata in XLSForm 
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/36a95d200fa1c9331688fe11b6cc52640a8e5582/source/metadata_xls.md" class="reference">6 Oct 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/7e0073b21f7ec60321f395b6d56ecb051b2704d5/source/metadata_xls.md" class="reference">12 Dec 2026</a>
 
 Metadata questions automatically gather information about the data collection process, such as the date, time, and device used, without requiring input from the respondent. You can also record audio in the background during data collection.
 
