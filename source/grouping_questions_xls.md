@@ -76,6 +76,14 @@ You can customize how question groups are displayed during data collection by de
 
 The available appearances and their behavior depend on whether you are collecting data using <a href="https://support.kobotoolbox.org/data_collection_kobocollect.html" class="reference">KoboCollect</a> or <a href="https://support.kobotoolbox.org/data_through_webforms.html" class="reference">web forms</a>.
 
+| **Appearance** | **Description** | **Compatibility** |
+| :--- | :--- | :--- |
+| `field-list` | Displays all questions within a group on the same page. Requires the `pages` theme in web forms to create separate pages. | Web forms and KoboCollect |
+| `compact` | Collapses the question group by default. Respondents can expand it to view and answer the questions. | Web forms only |
+| `no-collapse` | Keeps the question group expanded and prevents respondents from collapsing it. | Web forms only |
+| `no-print` | Excludes the question group from the printed version of the form without affecting its visibility during data collection. | Web forms only |
+| `w1`, `w2`, `w3`, etc. | Defines the relative width of the question group when using the <a href="https://support.kobotoolbox.org/form_style_xls.html" class="reference">Grid theme</a>. | Web forms only |
+
 ### Displaying grouped questions on the same page
 
 By default, KoboCollect displays each question on a separate screen, while web forms display all questions on a single page.
@@ -111,22 +119,6 @@ When collecting data using web forms, you must also apply the <a href="https://s
 <p class="note">
   <strong>Note:</strong> The <code>field-list</code> appearance can be applied to both question groups and <a href="https://support.kobotoolbox.org/repeat_groups_xls.html" class="reference">repeat groups</a>.
 </p>
-
-### Collapsing question groups
-
-In web forms, question groups can be collapsed or expanded during data collection. By default, groups are expanded.
-
-To change this behavior, enter one of the following appearances in the `appearance` column of the `begin_group` row:
-
-| **Appearance** | **Description** |
-| :--- | :--- |
-| `compact` | Collapses the question group by default. Respondents can expand it to view and answer the questions. |
-| `no-collapse` | Keeps the question group expanded and prevents respondents from collapsing it. |
-
-<p class="note">
-  <strong>Note:</strong> The <code>compact</code> and <code>no-collapse</code> group appearances are supported in web forms only.
-</p>
-
 
 ## Applying skip logic to question groups
 
