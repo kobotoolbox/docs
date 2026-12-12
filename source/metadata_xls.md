@@ -31,8 +31,8 @@ Available metadata questions in XLSForm include:
 
 | Type       | Description |
 |:--------------------|:-------------|
-| `start` | Records the exact time and date when a submission is started. |
-| `end` | Records the date and time when a submission is finalized. |
+| `start` | Records the exact time and date when a submission is started, in the timezone used by the data collection device or browser. |
+| `end` | Records the date and time when a submission is finalized, in the timezone used by the data collection device or browser. |
 | `today` | Records the date of the submission. |
 | `deviceid` | Records the unique identification of the device or browser used to collect data. The <code>deviceid</code> is automatically generated and cannot be modified by users.<br><br>**Note:** In KoboCollect, the <code>deviceid</code> is updated whenever the app is reinstalled on a device. When using web forms, the <code>deviceid</code> resets any time a new browser window is used. |
 | `username` | In KoboCollect, records the username saved in the <a href="https://support.kobotoolbox.org/kobocollect_settings.html#user-and-device-identity-settings">KoboCollect app settings</a>. If no username is set, it records the one used to sign in to the server.<br>When using web forms, the account username is recorded only if <a href="https://support.kobotoolbox.org/project_sharing_settings.html#allowing-submissions-without-authentication">authentication is required</a>.<br><br>**Note:** Because the `username` field can be edited in KoboCollect, it may not match the account used to authenticate to the server. To see which account submitted the data, refer to the automatically generated `_submitted_by` field.|
