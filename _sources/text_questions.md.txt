@@ -1,5 +1,5 @@
 # Text questions in KoboToolbox
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/6f05aaa00b0eaf39e8ec1db4a6529a491fb1c551/source/text_questions.md" class="reference">23 Apr 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/3e5511bacecef966c1a2123167b670be5937df81/source/text_questions.md" class="reference">12 Dec 2026</a>
 
 The **Text** question type in KoboToolbox allows respondents to enter open-ended responses in their own words. It is best used when the range of possible answers is not predefined, such as when collecting names, descriptions, explanations, or general feedback. 
 
@@ -45,7 +45,7 @@ The following appearances are available for text questions:
 | Appearance | Description | Compatibility |
 |:---|:---|:---|
 | `multiline` | Displays a larger text box for longer text responses.<br>![Multiline appearance](images/text_questions/multiline.png) | Web forms and KoboCollect |
-| `numbers` | Displays a numeric keyboard instead of a text keyboard (e.g., to collect phone numbers).<br>![Number appearance](images/text_questions/numbers.png)  | KoboCollect only |
+| `numbers` | Displays a numeric keyboard instead of a text keyboard (e.g., to collect phone numbers).<br>![Number appearance](images/text_questions/numbers.png)  | KoboCollect and web forms on mobile |
 | `url` (other) | Displays a clickable URL (web forms) or **Open URL** button (KoboCollect) under the question text and makes the question read-only. Enter the URL in the question's **Default Response** setting.<br>![URL appearance](images/text_questions/url.png) | Web forms and KoboCollect |
 | `masked` (other) | Masks text entered by the respondent (e.g., a password or confidential information).<br>![Masked appearance](images/text_questions/masked.png) | KoboCollect only |
 
