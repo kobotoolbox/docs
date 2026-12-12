@@ -65,6 +65,9 @@ The following advanced appearances are available for GPS questions:
 | <code>maps</code> | Displays a map for users to visualize the location that is being automatically recorded (<strong>Point</strong> only). | KoboCollect and web forms for mobile |
 | <code>placement-map</code> | Allows for manual selection of a location on a map (<strong>Point</strong> only). | KoboCollect and web forms for mobile |
 | <code>hide-input</code> | On computer, shows a larger map and hides other input fields (latitude, longitude, altitude, accuracy).<br><br>On mobile, only displays a button to record current location.<br><br>![Hide input advanced appearance](images/gps_questions/hide-input.png) | Web forms only |
+| `satellite` | Satellite and aerial imagery. | Web forms only |
+| `terrain` | Topographic map showing elevation, contour lines, and terrain features. | Web forms only |
+| `streets` | Standard OpenStreetMap showing roads, buildings, and other geographic features. | Web forms only |
 
 <p class="note">
 <strong>Note:</strong> If you are using web forms and want to record GPS location automatically without allowing respondents to manually select or enter coordinates, consider using the <code>background-geopoint</code> <a href="https://support.kobotoolbox.org/metadata_xls.html">metadata question</a>.
