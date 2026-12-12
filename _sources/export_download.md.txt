@@ -1,5 +1,5 @@
 # Exporting and downloading your data
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/0555624a3649d28cfa6a447487f3d9db86dcfad9/source/export_download.md" class="reference">11 Dec 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/d3f52c7914dfc97f484c0bd4c83a3b69aef6d148/source/export_download.md" class="reference">12 Dec 2026</a>
 
 
 <iframe src="https://www.youtube.com/embed/bXzwvvnhj7U" style="width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
@@ -46,9 +46,18 @@ When using the standard export formats (XLS, CSV, GeoJSON, and SPSS Labels), you
 
 | **Format**    | **Description**                                |
 | :----------------- | :--------------------------------------------- |
-| Question & choice labels (default)               | The exported file uses the full <strong>question labels</strong> (i.e., the question text) as column headers and full <strong>choice labels</strong> for responses to Select One and Select Many questions.                                  |
+| Question & choice labels (default) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;| The exported file uses the full <strong>question labels</strong> (i.e., the question text) as column headers and full <strong>choice labels</strong> for responses to Select One and Select Many questions.                                  |
 | Question & choice names      | The exported file uses <strong>question names</strong> as column headers and <strong>choice names</strong> for responses. These are the internal short names used to refer to questions and choices in your data. This export setting is recommended for importing data into data analysis software.                                  |
 | Labels in any of the defined languages           | The exported file uses <strong>question and choice labels</strong> in any of the languages set within the form.            |
+
+### Choosing between question and choice labels or names
+
+The best value and header format for your data export depends on how you plan to use the data.
+
+| **Format** | **Recommended for** |
+| :--- | :--- |
+| Labels | <ul><li><strong>Reviewing responses:</strong> Displays the full question text and choice labels for easier interpretation and quick data exploration.</li><li><strong>Sharing data:</strong> Provides stakeholders who may not be familiar with the questionnaire with more context.</li><li><strong>Working with translations:</strong> Exports question and choice labels in any of the languages defined in your form.</li></ul> |
+| Names | <ul><li><strong>Conducting data analysis:</strong> Uses shorter, standardized variable names and values that are easier to work with in statistical software.</li><li><strong>Maintaining consistency across form versions:</strong> Question and choice names remain consistent when labels are modified, provided the names themselves are unchanged.</li><li><strong>Avoiding special characters:</strong> Uses names that avoid spaces, accents, and other special characters that may cause issues in data analysis software.</li><li><strong>Integrating data with external applications:</strong> Uses consistent variable names and values to facilitate integration with databases, data visualization tools, and automated data processing workflows.</li></ul> |
 
 ## Advanced options
 
