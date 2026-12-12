@@ -72,20 +72,18 @@ In XLSForm, question groups can be repeated to collect the same set of responses
 
 ## Appearance settings for question groups
 
-A common reason to group questions is to display them together on a single page. You can adjust the group's appearance settings to control how grouped questions are shown during data collection. The steps vary depending on whether you are using [KoboCollect](https://support.kobotoolbox.org/data_collection_kobocollect.html) or [web forms](https://support.kobotoolbox.org/data_through_webforms.html).
+You can customize how question groups are displayed during data collection by defining their appearance in XLSForm. For example, you can display grouped questions together on a single page or control whether groups can be collapsed or expanded.
 
-<p class="note">
-<strong>Note:</strong> Appearance settings to display groups on a single page work both for question groups and <a href="https://support.kobotoolbox.org/repeat_groups_xls.html">repeat groups</a>.
-</p>
+The available appearances and their behavior depend on whether you are collecting data using <a href="https://support.kobotoolbox.org/data_collection_kobocollect.html" class="reference">KoboCollect</a> or <a href="https://support.kobotoolbox.org/data_through_webforms.html" class="reference">web forms</a>.
 
-### Using KoboCollect to collect data
+### Displaying grouped questions on the same page
 
-By default, KoboCollect displays each question on a separate screen. Users must move manually from one question to the next.
+By default, KoboCollect displays each question on a separate screen, while web forms display all questions on a single page.
 
-To **display all grouped questions on the same screen** in KoboCollect:
-1.  In the `survey` worksheet, add an `appearance` column.
-2.  In the `appearance` column, enter `field-list` in the `begin_group` row.
-    * Each question group will now appear on its own page.
+To display grouped questions together on a separate page:
+
+1. In the `survey` worksheet, add an `appearance` column.
+2. In the `appearance` column, enter `field-list` in the `begin_group` row.
 
 **survey worksheet**
 
@@ -98,14 +96,10 @@ To **display all grouped questions on the same screen** in KoboCollect:
 | end_group | | | |
 | survey |
 
-### Using web forms to collect data
+When collecting data using web forms, you must also apply the <a href="https://support.kobotoolbox.org/form_style_xls.html" class="reference">pages theme</a> to divide the form into separate pages. To do this:
 
-By default, web forms display all questions on a single page.
-
-To display each group of questions on its own page in web forms:
-1.  In the `settings` worksheet, add a `style` column.
-2.  In the second cell of the `style` column, enter `pages`.
-    * This applies the [pages theme](https://support.kobotoolbox.org/form_style_xls.html) to your web form, dividing it into separate pages similar to KoboCollect. 
+1. In the `settings` worksheet, add a `style` column.
+2. In the second cell of the `style` column, enter `pages`.
 
 **settings worksheet**
 
@@ -114,20 +108,24 @@ To display each group of questions on its own page in web forms:
 | pages |
 | settings |
 
-3.  In the `survey` worksheet, add an `appearance` column.
-4.  In the `appearance` column, enter `field-list` in the `begin_group` row.
-    * Each question group will now appear on its own page.
+<p class="note">
+  <strong>Note:</strong> The <code>field-list</code> appearance can be applied to both question groups and <a href="https://support.kobotoolbox.org/repeat_groups_xls.html" class="reference">repeat groups</a>.
+</p>
 
-**survey worksheet**
+### Collapsing question groups
 
-| type | name | label | appearance |
-| :--- | :--- | :--- | :--- |
-| begin_group | personal_info | Section A: Personal Information | **field-list** |
-| text | name | What is your name? | |
-| integer | age | How old are you? | |
-| select_one yn | married | Are you married? | |
-| end_group | | | |
-| survey |
+In web forms, question groups can be collapsed or expanded during data collection. By default, groups are expanded.
+
+To change this behavior, enter one of the following appearances in the `appearance` column of the `begin_group` row:
+
+| **Appearance** | **Description** |
+| :--- | :--- |
+| `compact` | Collapses the question group by default. Respondents can expand it to view and answer the questions. |
+| `no-collapse` | Keeps the question group expanded and prevents respondents from collapsing it. |
+
+<p class="note">
+  <strong>Note:</strong> The <code>compact</code> and <code>no-collapse</code> group appearances are supported in web forms only.
+</p>
 
 
 ## Applying skip logic to question groups
