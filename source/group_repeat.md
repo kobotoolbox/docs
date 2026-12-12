@@ -91,7 +91,19 @@ To skip a group of questions, ensure you have at least one controlling question 
     To learn more about adding skip logic conditions, see <a href="https://support.kobotoolbox.org/skip_logic.html">Adding skip logic in the Formbuilder</a>.
 </p>
 
-### Repeating a question group
+### Collapsing question groups
+
+In web forms, question groups can be collapsed or expanded during data collection. By default, groups are expanded.
+
+To change this behavior, open the group settings. Under **Appearance (Advanced)**, select **other (Advanced)** and enter one of the following appearances:
+
+| **Appearance** | **Description** |
+| :--- | :--- |
+| `compact` | Collapses the question group by default. Respondents can expand it to view and answer the questions. |
+| `no-collapse` | Keeps the question group expanded and prevents respondents from collapsing it. |
+
+
+## Repeating a question group
 A repeat group allows a set of questions to be answered multiple times within a form. For example, in a household survey, you could use a repeat group to collect the name, age, gender, and education status for every household member. 
 
 To create a question group:
