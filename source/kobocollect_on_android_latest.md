@@ -97,7 +97,7 @@ To configure other devices using the QR code:
 If the setup is successful, the app will be configured automatically.
 
 <p class="note">
-    <strong>Note:</strong> The QR code contains your account credentials, including your password. Anyone who scans it will have the same access permissions as the account it was generated from. If you only want someone to collect data (e.g., an enumerator), <strong>make sure the account used to generate the QR code does not have permissions to view, edit, or delete data.</strong> To keep your data safe, avoid sharing QR codes from accounts with full access.
+    <strong>Note:</strong> The QR code may contain your account credentials, including your password. Anyone who scans it will have the same access permissions as the account it was generated from. If you only want someone to collect data (e.g., an enumerator), <strong>make sure the account used to generate the QR code does not have permissions to view, edit, or delete data.</strong> To keep your data safe, avoid sharing QR codes from accounts with full access.
 </p>
 
 ### Setting up multiple projects in KoboCollect
