@@ -1,5 +1,5 @@
 # Collecting GPS data with KoboToolbox
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/2e7720f9533786c72168466010e37c5e5ebd8993/source/collect_gps.md" class="reference">12 Dec 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/9b1059bb033f2a569b7bb67fa119dd1d744efb1b/source/collect_gps.md" class="reference">12 Dec 2026</a>
 
 KoboToolbox allows you to collect GPS data in your forms, including when working offline. GPS questions can capture **a single location, a route, or an area** during data collection. This is useful for tasks such as mapping infrastructure, tracking field visits, monitoring environmental sites, or recording service locations. GPS data can be collected using both [web forms](https://support.kobotoolbox.org/data_through_webforms.html) and [KoboCollect](https://support.kobotoolbox.org/data_collection_kobocollect.html).
 
