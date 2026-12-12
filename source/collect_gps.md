@@ -67,7 +67,7 @@ You can detect the current location of the device by clicking on the <strong>loc
 
 When using **web forms on mobile devices**, the map and address search bar are not displayed by default. Respondents can detect the current location of the device or manually enter GPS coordinates.
 
-For line and area questions, respondents can add multiple points on the map to create a route or polygon. 
+For **line** and **area** questions, respondents can add multiple points on the map to create a route or polygon. They can also click the gray, underlined **KML** link to open a text box and paste KML coordinates.
 
 You can use [appearances](https://support.kobotoolbox.org/gps_questions.html#advanced-appearances) to customize how GPS questions are displayed, including hiding the coordinate input fields or displaying a map on mobile. To collect a location automatically without allowing manual selection, you can also use `background-geopoint`.
 
