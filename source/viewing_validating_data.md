@@ -74,6 +74,15 @@ Each submission in the data table includes system-generated fields that help ide
 <strong>Note:</strong> These fields differ from user-enabled <a href="https://support.kobotoolbox.org/form_meta.html">form metadata</a> because they are automatically generated for each submission. You do not need to add them during form development.
 </p>
 
+### Timestamps in the data table
+
+In the data table, timestamps are **displayed in the timezone of your browser**, regardless of the timezone in which the data was collected. 
+
+As a result: 
+* Timestamps may appear differently for users in different timezones
+* Timestamps may appear differently when comparing the data table with exported data.
+
+
 ## Filtering and sorting your data
 
 By default, submissions in KoboToolbox appear in the data table in submission order, with the most recent entries at the top. In large projects, filtering and sorting are essential for exploring, reviewing, and cleaning data. They help you quickly find specific respondents, examine patterns, and identify records that need attention.
