@@ -1,5 +1,5 @@
 # Question appearances in XLSForm
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/c847915d947588f16bb0a707aaa6471faa45db6e/source/appearances_xls.md" class="reference">12 Dec 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/acdbc307ac645fa7f3635a700fc50e33c614dc3b/source/appearances_xls.md" class="reference">12 Dec 2026</a>
 
 Question appearances allow you to customize how questions are displayed in the form and the type of responses they collect. This article explains how to add question appearances in XLSForm and lists common appearances by question type. 
 
@@ -81,7 +81,7 @@ Text questions allow users to [collect open-ended responses](https://support.kob
 
 | Appearance | Description | Compatibility |
 | :--- | :--- | :--- |
-| `numbers` | Displays a numeric keyboard instead of a text keyboard (e.g., to collect phone numbers). | KoboCollect only |
+| `numbers` | Displays a numeric keyboard instead of a text keyboard (e.g., to collect phone numbers). | KoboCollect and web forms on mobile |
 | `multiline` | Displays a larger text box for longer text responses. | Web forms and KoboCollect |
 | `url` | Displays a clickable URL under the question text and makes the question read-only. Requires entering a URL in the question's `default` column, or in the `calculation` column if the URL includes dynamic values. Also works with `note` questions. | Web forms and KoboCollect |
 | `masked` | Masks text entered by the respondent (e.g., a password or confidential information). | KoboCollect only |
