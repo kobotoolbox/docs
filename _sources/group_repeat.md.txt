@@ -1,5 +1,5 @@
 # Groups and repeat groups in the Formbuilder
-**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/07482c7591e4217b6dea120e3d8fedba851f49ca/source/group_repeat.md" class="reference">12 Dec 2026</a>
+**Last updated:** <a href="https://github.com/kobotoolbox/docs/blob/235d8a1b1ae1c31db82ab21a81a5ad8a9065c938/source/group_repeat.md" class="reference">12 Dec 2026</a>
 
 
 <iframe src="https://www.youtube.com/embed/nmPACLvYnUI?si=mkUi9RBLNHObj9ei" style="width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
@@ -91,7 +91,19 @@ To skip a group of questions, ensure you have at least one controlling question 
     To learn more about adding skip logic conditions, see <a href="https://support.kobotoolbox.org/skip_logic.html">Adding skip logic in the Formbuilder</a>.
 </p>
 
-### Repeating a question group
+### Collapsing question groups
+
+In web forms, question groups can be collapsed or expanded during data collection. By default, groups are expanded.
+
+To change this behavior, open the group settings. Under **Appearance (Advanced)**, select **other (Advanced)** and enter one of the following appearances:
+
+| **Appearance** | **Description** |
+| :--- | :--- |
+| `compact` | Collapses the question group by default. Respondents can expand it to view and answer the questions. |
+| `no-collapse` | Keeps the question group expanded and prevents respondents from collapsing it. |
+
+
+## Repeating a question group
 A repeat group allows a set of questions to be answered multiple times within a form. For example, in a household survey, you could use a repeat group to collect the name, age, gender, and education status for every household member. 
 
 To create a question group:

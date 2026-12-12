@@ -182,7 +182,7 @@
           
   <section id="groups-and-repeat-groups-in-the-formbuilder">
 <h1>Groups and repeat groups in the Formbuilder<a class="headerlink" href="#groups-and-repeat-groups-in-the-formbuilder" title="Link to this heading">¶</a></h1>
-<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/07482c7591e4217b6dea120e3d8fedba851f49ca/source/group_repeat.md" class="reference">12 Dec 2026</a></p>
+<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/235d8a1b1ae1c31db82ab21a81a5ad8a9065c938/source/group_repeat.md" class="reference">12 Dec 2026</a></p>
 <iframe src="https://www.youtube.com/embed/nmPACLvYnUI?si=mkUi9RBLNHObj9ei" style="width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 <p>Grouping questions helps organize related questions into sections, adds structure to your form, and makes it easier to navigate. For example, all demographic questions can be grouped together in one section of the form.</p>
 <p>Users may need to group questions for various reasons:</p>
@@ -263,8 +263,29 @@
     To learn more about adding skip logic conditions, see <a href="https://support.kobotoolbox.org/skip_logic.html">Adding skip logic in the Formbuilder</a>.
 </p>
 </section>
+<section id="collapsing-question-groups">
+<h3>Collapsing question groups<a class="headerlink" href="#collapsing-question-groups" title="Link to this heading">¶</a></h3>
+<p>In web forms, question groups can be collapsed or expanded during data collection. By default, groups are expanded.</p>
+<p>To change this behavior, open the group settings. Under <strong>Appearance (Advanced)</strong>, select <strong>other (Advanced)</strong> and enter one of the following appearances:</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head text-left"><p><strong>Appearance</strong></p></th>
+<th class="head text-left"><p><strong>Description</strong></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">compact</span></code></p></td>
+<td class="text-left"><p>Collapses the question group by default. Respondents can expand it to view and answer the questions.</p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">no-collapse</span></code></p></td>
+<td class="text-left"><p>Keeps the question group expanded and prevents respondents from collapsing it.</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
 <section id="repeating-a-question-group">
-<h3>Repeating a question group<a class="headerlink" href="#repeating-a-question-group" title="Link to this heading">¶</a></h3>
+<h2>Repeating a question group<a class="headerlink" href="#repeating-a-question-group" title="Link to this heading">¶</a></h2>
 <p>A repeat group allows a set of questions to be answered multiple times within a form. For example, in a household survey, you could use a repeat group to collect the name, age, gender, and education status for every household member.</p>
 <p>To create a question group:</p>
 <ol class="arabic simple">
@@ -276,7 +297,6 @@
 <p class="note">
     <b>Note:</b> Adding repeat groups to your form creates a different data structure compared to standard variables or groups. When you download your data in .xlsx format, you will find a separate sheet for each repeat group. For more information on exporting and using repeat group data, see <a href="https://support.kobotoolbox.org/managing_repeat_groups.html">Managing repeat group data</a>.
 </p>
-</section>
 <section id="advanced-settings-for-repeat-groups">
 <h3>Advanced settings for repeat groups<a class="headerlink" href="#advanced-settings-for-repeat-groups" title="Link to this heading">¶</a></h3>
 <p>When using repeat groups, it is recommended to <strong>display all questions within each repetition on the same screen</strong>, especially when collecting data using web forms. If you are using the <strong>Multiple pages</strong> web form theme, select the <a class="reference external" href="https://support.kobotoolbox.org/group_repeat.html?utm_source=chatgpt.com#displaying-grouped-questions-on-the-same-screen">field-list appearance</a> in the repeat group settings.</p>
@@ -356,6 +376,7 @@
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Groups and repeat groups in the Formbuilder</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="#creating-and-managing-question-groups">Creating and managing question groups</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#question-group-settings">Question group settings</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#repeating-a-question-group">Repeating a question group</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="matrix_response.html">Creating a question matrix in the Formbuilder</a></li>
