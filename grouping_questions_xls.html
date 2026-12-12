@@ -182,7 +182,7 @@
           
   <section id="grouping-questions-in-xlsform">
 <h1>Grouping questions in XLSForm<a class="headerlink" href="#grouping-questions-in-xlsform" title="Link to this heading">¶</a></h1>
-<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/6f05aaa00b0eaf39e8ec1db4a6529a491fb1c551/source/grouping_questions_xls.md" class="reference">23 Apr 2026</a></p>
+<p><strong>Last updated:</strong> <a href="https://github.com/kobotoolbox/docs/blob/2e34c7ebd7b11ebe29d6f95fe0dc65854fc61a96/source/grouping_questions_xls.md" class="reference">12 Dec 2026</a></p>
 <p>Grouping questions in XLSForm helps organize related content into clear, structured sections, improving form layout and navigation. For example, you can group all demographic questions into one section.</p>
 <p>XLSForm makes it easy to create groups and <a class="reference external" href="https://support.kobotoolbox.org/grouping_questions_xls.html#nested-groups">nested groups</a>, and to apply <a class="reference external" href="https://support.kobotoolbox.org/grouping_questions_xls.html#applying-skip-logic-to-question-groups">skip logic</a> to entire question groups. Group-level skip logic streamlines the respondent’s experience by showing only relevant sections based on previous answers.</p>
 <p>This article covers the following topics:</p>
@@ -312,21 +312,15 @@
 </section>
 <section id="appearance-settings-for-question-groups">
 <h2>Appearance settings for question groups<a class="headerlink" href="#appearance-settings-for-question-groups" title="Link to this heading">¶</a></h2>
-<p>A common reason to group questions is to display them together on a single page. You can adjust the group’s appearance settings to control how grouped questions are shown during data collection. The steps vary depending on whether you are using <a class="reference external" href="https://support.kobotoolbox.org/data_collection_kobocollect.html">KoboCollect</a> or <a class="reference external" href="https://support.kobotoolbox.org/data_through_webforms.html">web forms</a>.</p>
-<p class="note">
-<strong>Note:</strong> Appearance settings to display groups on a single page work both for question groups and <a href="https://support.kobotoolbox.org/repeat_groups_xls.html">repeat groups</a>.
-</p>
-<section id="using-kobocollect-to-collect-data">
-<h3>Using KoboCollect to collect data<a class="headerlink" href="#using-kobocollect-to-collect-data" title="Link to this heading">¶</a></h3>
-<p>By default, KoboCollect displays each question on a separate screen. Users must move manually from one question to the next.</p>
-<p>To <strong>display all grouped questions on the same screen</strong> in KoboCollect:</p>
+<p>You can customize how question groups are displayed during data collection by defining their appearance in XLSForm. For example, you can display grouped questions together on a single page or control whether groups can be collapsed or expanded.</p>
+<p>The available appearances and their behavior depend on whether you are collecting data using <a href="https://support.kobotoolbox.org/data_collection_kobocollect.html" class="reference">KoboCollect</a> or <a href="https://support.kobotoolbox.org/data_through_webforms.html" class="reference">web forms</a>.</p>
+<section id="displaying-grouped-questions-on-the-same-page">
+<h3>Displaying grouped questions on the same page<a class="headerlink" href="#displaying-grouped-questions-on-the-same-page" title="Link to this heading">¶</a></h3>
+<p>By default, KoboCollect displays each question on a separate screen, while web forms display all questions on a single page.</p>
+<p>To display grouped questions together on a separate page:</p>
 <ol class="arabic simple">
 <li><p>In the <code class="docutils literal notranslate"><span class="pre">survey</span></code> worksheet, add an <code class="docutils literal notranslate"><span class="pre">appearance</span></code> column.</p></li>
-<li><p>In the <code class="docutils literal notranslate"><span class="pre">appearance</span></code> column, enter <code class="docutils literal notranslate"><span class="pre">field-list</span></code> in the <code class="docutils literal notranslate"><span class="pre">begin_group</span></code> row.</p>
-<ul class="simple">
-<li><p>Each question group will now appear on its own page.</p></li>
-</ul>
-</li>
+<li><p>In the <code class="docutils literal notranslate"><span class="pre">appearance</span></code> column, enter <code class="docutils literal notranslate"><span class="pre">field-list</span></code> in the <code class="docutils literal notranslate"><span class="pre">begin_group</span></code> row.</p></li>
 </ol>
 <p><strong>survey worksheet</strong></p>
 <table class="docutils align-default">
@@ -370,18 +364,10 @@
 </tr>
 </tbody>
 </table>
-</section>
-<section id="using-web-forms-to-collect-data">
-<h3>Using web forms to collect data<a class="headerlink" href="#using-web-forms-to-collect-data" title="Link to this heading">¶</a></h3>
-<p>By default, web forms display all questions on a single page.</p>
-<p>To display each group of questions on its own page in web forms:</p>
+<p>When collecting data using web forms, you must also apply the <a href="https://support.kobotoolbox.org/form_style_xls.html" class="reference">pages theme</a> to divide the form into separate pages. To do this:</p>
 <ol class="arabic simple">
 <li><p>In the <code class="docutils literal notranslate"><span class="pre">settings</span></code> worksheet, add a <code class="docutils literal notranslate"><span class="pre">style</span></code> column.</p></li>
-<li><p>In the second cell of the <code class="docutils literal notranslate"><span class="pre">style</span></code> column, enter <code class="docutils literal notranslate"><span class="pre">pages</span></code>.</p>
-<ul class="simple">
-<li><p>This applies the <a class="reference external" href="https://support.kobotoolbox.org/form_style_xls.html">pages theme</a> to your web form, dividing it into separate pages similar to KoboCollect.</p></li>
-</ul>
-</li>
+<li><p>In the second cell of the <code class="docutils literal notranslate"><span class="pre">style</span></code> column, enter <code class="docutils literal notranslate"><span class="pre">pages</span></code>.</p></li>
 </ol>
 <p><strong>settings worksheet</strong></p>
 <table class="docutils align-default">
@@ -396,56 +382,32 @@
 </tr>
 </tbody>
 </table>
-<ol class="arabic simple" start="3">
-<li><p>In the <code class="docutils literal notranslate"><span class="pre">survey</span></code> worksheet, add an <code class="docutils literal notranslate"><span class="pre">appearance</span></code> column.</p></li>
-<li><p>In the <code class="docutils literal notranslate"><span class="pre">appearance</span></code> column, enter <code class="docutils literal notranslate"><span class="pre">field-list</span></code> in the <code class="docutils literal notranslate"><span class="pre">begin_group</span></code> row.</p>
-<ul class="simple">
-<li><p>Each question group will now appear on its own page.</p></li>
-</ul>
-</li>
-</ol>
-<p><strong>survey worksheet</strong></p>
+<p class="note">
+  <strong>Note:</strong> The <code>field-list</code> appearance can be applied to both question groups and <a href="https://support.kobotoolbox.org/repeat_groups_xls.html" class="reference">repeat groups</a>.
+</p>
+</section>
+<section id="collapsing-question-groups">
+<h3>Collapsing question groups<a class="headerlink" href="#collapsing-question-groups" title="Link to this heading">¶</a></h3>
+<p>In web forms, question groups can be collapsed or expanded during data collection. By default, groups are expanded.</p>
+<p>To change this behavior, enter one of the following appearances in the <code class="docutils literal notranslate"><span class="pre">appearance</span></code> column of the <code class="docutils literal notranslate"><span class="pre">begin_group</span></code> row:</p>
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head text-left"><p>type</p></th>
-<th class="head text-left"><p>name</p></th>
-<th class="head text-left"><p>label</p></th>
-<th class="head text-left"><p>appearance</p></th>
+<tr class="row-odd"><th class="head text-left"><p><strong>Appearance</strong></p></th>
+<th class="head text-left"><p><strong>Description</strong></p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td class="text-left"><p>begin_group</p></td>
-<td class="text-left"><p>personal_info</p></td>
-<td class="text-left"><p>Section A: Personal Information</p></td>
-<td class="text-left"><p><strong>field-list</strong></p></td>
+<tr class="row-even"><td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">compact</span></code></p></td>
+<td class="text-left"><p>Collapses the question group by default. Respondents can expand it to view and answer the questions.</p></td>
 </tr>
-<tr class="row-odd"><td class="text-left"><p>text</p></td>
-<td class="text-left"><p>name</p></td>
-<td class="text-left"><p>What is your name?</p></td>
-<td class="text-left"><p></p></td>
-</tr>
-<tr class="row-even"><td class="text-left"><p>integer</p></td>
-<td class="text-left"><p>age</p></td>
-<td class="text-left"><p>How old are you?</p></td>
-<td class="text-left"><p></p></td>
-</tr>
-<tr class="row-odd"><td class="text-left"><p>select_one yn</p></td>
-<td class="text-left"><p>married</p></td>
-<td class="text-left"><p>Are you married?</p></td>
-<td class="text-left"><p></p></td>
-</tr>
-<tr class="row-even"><td class="text-left"><p>end_group</p></td>
-<td class="text-left"><p></p></td>
-<td class="text-left"><p></p></td>
-<td class="text-left"><p></p></td>
-</tr>
-<tr class="row-odd"><td class="text-left"><p>survey</p></td>
-<td class="text-left"><p></p></td>
-<td class="text-left"><p></p></td>
-<td class="text-left"><p></p></td>
+<tr class="row-odd"><td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">no-collapse</span></code></p></td>
+<td class="text-left"><p>Keeps the question group expanded and prevents respondents from collapsing it.</p></td>
 </tr>
 </tbody>
 </table>
+<p class="note">
+  <strong>Note:</strong> The <code>compact</code> and <code>no-collapse</code> group appearances are supported in web forms only.
+</p>
 </section>
 </section>
 <section id="applying-skip-logic-to-question-groups">
