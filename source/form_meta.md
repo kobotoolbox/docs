@@ -20,8 +20,8 @@ Available metadata questions in the Formbuilder include:
 
 | Metadata | Description |
 |:---|:---|
-| start time | Records the exact time and date when a submission is started. |
-| end time | Records the date and time when a submission is finalized. |
+| start time | Records the exact time and date when a submission is started, in the timezone used by the data collection device or browser. |
+| end time | Records the date and time when a submission is finalized, in the timezone used by the data collection device or browser. |
 | today | Records the date of the submission. |
 | audit | Captures a [detailed log](https://support.kobotoolbox.org/form_meta.html#audit-metadata-question) of the interview process, including start time, end time, location, and user actions during the entire data collection process. This metadata question is not supported in web forms.|
 | username | In KoboCollect, records the username saved in the <a href="https://support.kobotoolbox.org/kobocollect_settings.html#user-and-device-identity-settings">KoboCollect app settings</a>. If no username is set, it records the one used to sign in to the server.<br>When using web forms, the account username is recorded only if <a href="https://support.kobotoolbox.org/project_sharing_settings.html#allowing-submissions-without-authentication">authentication is required</a>.<br><br><strong>Note:</strong> Because the <code>username</code> field can be edited in KoboCollect, it may not match the account used to authenticate to the server. To see which account submitted the data, refer to the system-generated <code>_submitted_by</code> field. |
