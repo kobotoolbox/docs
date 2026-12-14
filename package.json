@@ -12,18 +12,18 @@
     "generate-icons": "node ./scripts/generate_icons.js"
   },
   "dependencies": {
-    "@tabler/icons-webfont": "^3.48.0",
+    "@tabler/icons-webfont": "^3.58.0",
     "kobo-common": "github:kobotoolbox/kobo-common#semver:1.34.0",
-    "subset-font": "^2.9.0"
+    "subset-font": "^2.10.0"
   },
   "devDependencies": {
-    "autoprefixer": "^10.6.1",
-    "browserslist": "^4.28.8",
-    "fantasticon": "^3.0.0",
-    "postcss": "^8.5.28",
-    "postcss-cli": "^11.0.1",
-    "sass": "^1.105.0",
-    "simple-git": "^3.36.0"
+    "autoprefixer": "^10.7.1",
+    "browserslist": "^4.29.6",
+    "fantasticon": "^4.1.0",
+    "postcss": "^8.5.35",
+    "postcss-cli": "^12.0.0",
+    "sass": "^1.109.0",
+    "simple-git": "^4.3.0"
   },
   "browserslist": [
     "last 4 version"
