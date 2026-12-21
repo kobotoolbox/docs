@@ -114,6 +114,7 @@ html_js_files = [
     'js/sidebar_toc.js',
     'js/smoothscroll-polyfill.js',
     'js/table-sheets.js',
+    'js/did-you-know.js',
 ]
 
 html_favicon = '../../source/images/index/favicon.png'
