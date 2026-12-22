@@ -118,4 +118,7 @@ html_js_files = [
 
 html_favicon = '../../source/images/index/favicon.png'
 
-redirects = {"server": "creating_account.html"}
+redirects = {"server": "creating_account.html",
+    "pulling_data_into_excelquery": "connect_excel_powerbi.html",
+    "pulling_data_into_powerbi": "connect_excel_powerbi.html",
+}

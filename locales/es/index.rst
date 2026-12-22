@@ -216,9 +216,8 @@ Explora orientación práctica sobre los temas y funciones de KoboToolbox
 
   api
   synchronous_exports
-  pulling_data_into_excelquery
-  pulling_data_into_powerbi
   merging_dataset_excel_power_query
+  connect_excel_powerbi
   rest_services
   upload_to_gis
   kobotoolbox_monday_integration
