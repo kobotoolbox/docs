@@ -118,4 +118,6 @@ html_js_files = [
 
 html_favicon = '../../source/images/index/favicon.png'
 
-redirects = {"server": "creating_account.html"}
+redirects = {"server": "creating_account.html",
+    "kobotoolbox_monday_integration": "platform_integrations.html",
+}
