@@ -216,6 +216,7 @@ Explora orientación práctica sobre los temas y funciones de KoboToolbox
 
   api
   synchronous_exports
+  data_endpoint
   pulling_data_into_excelquery
   pulling_data_into_powerbi
   merging_dataset_excel_power_query
