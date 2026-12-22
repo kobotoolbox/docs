@@ -14,7 +14,7 @@ Hay tres formas de acceder a **KoboToolbox**:
    a través de uno de los servidores públicos que se encuentran en la
    [página de registro](https://www.kobotoolbox.org/sign-up/). El **Servidor
    Global** es utilizado por la mayoría de nuestros usuarios. El **Servidor con
-   sede en la Unión Europea** está alojado en Irlanda y es utilizado por
+   sede en la Unión Europea** está alojado en Irlanda y Alemania y es utilizado por
    organizaciones que requieren o prefieren el almacenamiento de datos en la
    Unión Europea (UE).
 1. **Servidores privados**: Muchas organizaciones grandes tienen su propio
@@ -37,18 +37,6 @@ Hay tres formas de acceder a **KoboToolbox**:
 
 - Los dos servidores públicos de KoboToolbox aparecen en esta página.
 
-![Servidores de KoboToolbox](images/creating_account/servers-2023.png)
-
-El **Servidor Global** es utilizado por la mayoría de nuestros usuarios.
-
-El **Servidor con sede en la Unión Europea** está alojado en Irlanda y es
-utilizado por organizaciones que requieren o prefieren el almacenamiento de
-datos en la UE.
-
-<p class="note">
-  <b>Nota importante</b>: No es posible compartir proyectos ni datos entre los dos servidores. Esto significa que todos los usuarios que trabajen en un proyecto compartido deben usar el mismo servidor para acceder al proyecto.
-</p>
-
 - Haz clic en **CREATE AN ACCOUNT** en el servidor de tu elección.
 - En la página **Create an account**, ingresa los datos en el formulario y haz
   clic en **CREATE ACCOUNT**.
@@ -66,6 +54,26 @@ obtener más ayuda, también puedes leer el artículo
 - Inicia sesión en la dirección de correo electrónico que usaste al crear tu
   cuenta y haz clic en el enlace de activación que te enviamos. Esto iniciará
   sesión automáticamente en **KoboToolbox**.
+
+### Elegir el servidor adecuado
+
+Un servidor es el sistema informático donde se almacenan tu cuenta de KoboToolbox, tus proyectos y tus datos.
+
+KoboToolbox tiene dos servidores públicos:
+
+| **Servidor** | **Descripción** |
+|:---|:---|
+| **Servidor Global** | Lo usa la mayoría de los usuarios de KoboToolbox. |
+| **Servidor con sede en la Unión Europea** | Está alojado en Irlanda y Alemania para las organizaciones que necesitan o prefieren alojar sus datos en la Unión Europea. |
+
+![Servidores de KoboToolbox](images/creating_account/servers.png)
+
+Ambos servidores ofrecen las mismas funcionalidades. La única diferencia es dónde se alojan tu cuenta y tus datos.
+
+<p class="note">
+<strong>Nota:</strong>
+    No se pueden compartir proyectos ni datos entre el Servidor Global y el Servidor con sede en la Unión Europea. Todos los usuarios que colaboran en un proyecto deben tener una cuenta en el mismo servidor.
+</p>
 
 ## Volver a iniciar sesión en KoboToolbox
 
